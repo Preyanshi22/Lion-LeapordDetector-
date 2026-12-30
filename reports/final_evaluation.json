@@ -1,0 +1,202 @@
+{
+  "experiments_val": [
+    {
+      "precision": 0.8082,
+      "recall": 0.3726,
+      "mAP50": 0.4415,
+      "mAP50_95": 0.2135,
+      "fitness": 0.2135,
+      "per_class": {
+        "Lion": {
+          "precision": 0.9204,
+          "recall": 0.1333,
+          "ap50": 0.2533,
+          "ap50_95": 0.1097
+        },
+        "Leopard": {
+          "precision": 0.6959,
+          "recall": 0.6119,
+          "ap50": 0.6296,
+          "ap50_95": 0.3172
+        }
+      },
+      "name": "exp1_yolo11n_baseline",
+      "weights_init": "yolo11n.pt",
+      "best_pt": "c:\\WildLife\\runs\\exp1_yolo11n_baseline\\weights\\best.pt",
+      "imgsz": 640
+    },
+    {
+      "precision": 0.3177,
+      "recall": 0.3824,
+      "mAP50": 0.2436,
+      "mAP50_95": 0.0969,
+      "fitness": 0.0969,
+      "per_class": {
+        "Lion": {
+          "precision": 0.2652,
+          "recall": 0.44,
+          "ap50": 0.2196,
+          "ap50_95": 0.0907
+        },
+        "Leopard": {
+          "precision": 0.3702,
+          "recall": 0.3247,
+          "ap50": 0.2676,
+          "ap50_95": 0.1031
+        }
+      },
+      "name": "exp2_yolo11s_tuned640",
+      "weights_init": "yolo11s.pt",
+      "best_pt": "c:\\WildLife\\runs\\exp2_yolo11s_tuned640\\weights\\best.pt",
+      "imgsz": 640
+    },
+    {
+      "precision": 0.3748,
+      "recall": 0.4543,
+      "mAP50": 0.3214,
+      "mAP50_95": 0.1263,
+      "fitness": 0.1263,
+      "per_class": {
+        "Lion": {
+          "precision": 0.4229,
+          "recall": 0.3713,
+          "ap50": 0.2535,
+          "ap50_95": 0.1086
+        },
+        "Leopard": {
+          "precision": 0.3266,
+          "recall": 0.5373,
+          "ap50": 0.3892,
+          "ap50_95": 0.1441
+        }
+      },
+      "name": "exp3_yolo11s_hi_res800",
+      "weights_init": "yolo11s.pt",
+      "best_pt": "c:\\WildLife\\runs\\exp3_yolo11s_hi_res800\\weights\\best.pt",
+      "imgsz": 800
+    },
+    {
+      "precision": 0.6111,
+      "recall": 0.5075,
+      "mAP50": 0.5287,
+      "mAP50_95": 0.2511,
+      "fitness": 0.2511,
+      "per_class": {
+        "Lion": {
+          "precision": 0.5473,
+          "recall": 0.24,
+          "ap50": 0.3244,
+          "ap50_95": 0.1425
+        },
+        "Leopard": {
+          "precision": 0.675,
+          "recall": 0.7749,
+          "ap50": 0.7329,
+          "ap50_95": 0.3597
+        }
+      },
+      "name": "exp4_yolo11s_640_converged",
+      "weights_init": "yolo11s.pt",
+      "best_pt": "c:\\WildLife\\runs\\exp4_yolo11s_640_converged\\weights\\best.pt",
+      "imgsz": 640
+    },
+    {
+      "precision": 0.6515,
+      "recall": 0.4284,
+      "mAP50": 0.4472,
+      "mAP50_95": 0.197,
+      "fitness": 0.197,
+      "per_class": {
+        "Lion": {
+          "precision": 0.6786,
+          "recall": 0.2,
+          "ap50": 0.3203,
+          "ap50_95": 0.1365
+        },
+        "Leopard": {
+          "precision": 0.6244,
+          "recall": 0.6567,
+          "ap50": 0.5742,
+          "ap50_95": 0.2575
+        }
+      },
+      "name": "exp5_yolo11s_800_converged",
+      "weights_init": "yolo11s.pt",
+      "best_pt": "c:\\WildLife\\runs\\exp5_yolo11s_800_converged\\weights\\best.pt",
+      "imgsz": 800
+    }
+  ],
+  "selected_model": "exp4_yolo11s_640_converged",
+  "held_out_test_metrics": {
+    "model_name": "exp4_yolo11s_640_converged",
+    "imgsz": 640,
+    "precision": 0.9054,
+    "recall": 0.6286,
+    "mAP50": 0.6971,
+    "mAP50_95": 0.3524,
+    "per_class": {
+      "Lion": {
+        "precision": 0.8902,
+        "recall": 0.4894,
+        "ap50": 0.5747,
+        "ap50_95": 0.2954
+      },
+      "Leopard": {
+        "precision": 0.9206,
+        "recall": 0.7679,
+        "ap50": 0.8195,
+        "ap50_95": 0.4093
+      }
+    }
+  },
+  "cooccurrence_tests": {
+    "real_v01_cooccurring_total": 13,
+    "real_v01_detected_both": 11,
+    "unseen_composites_total": 4,
+    "unseen_composites_detected_both": 3
+  },
+  "speed_benchmark": {
+    "pytorch_gpu_fps": 12.15,
+    "pytorch_gpu_ms_per_img": 82.28,
+    "onnx_cpu_fps": 1.93,
+    "onnx_cpu_ms_per_img": 519.37
+  },
+  "unseen_video_demos": [
+    {
+      "video_index": 10,
+      "file": "VID_20260628_171536465.mp4",
+      "frames": 510,
+      "lion_detected_frames": 500,
+      "leopard_detected_frames": 0,
+      "processing_fps": 0.13,
+      "output_video": "c:\\WildLife\\submission\\evaluation\\unseen_videos\\pred_v10.mp4"
+    },
+    {
+      "video_index": 15,
+      "file": "WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4",
+      "frames": 542,
+      "lion_detected_frames": 376,
+      "leopard_detected_frames": 1,
+      "processing_fps": 16.79,
+      "output_video": "c:\\WildLife\\submission\\evaluation\\unseen_videos\\pred_v15.mp4"
+    },
+    {
+      "video_index": 16,
+      "file": "WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4",
+      "frames": 1271,
+      "lion_detected_frames": 293,
+      "leopard_detected_frames": 1139,
+      "processing_fps": 17.52,
+      "output_video": "c:\\WildLife\\submission\\evaluation\\unseen_videos\\pred_v16.mp4"
+    },
+    {
+      "video_index": 19,
+      "file": "WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4",
+      "frames": 713,
+      "lion_detected_frames": 4,
+      "leopard_detected_frames": 115,
+      "processing_fps": 17.12,
+      "output_video": "c:\\WildLife\\submission\\evaluation\\unseen_videos\\pred_v19.mp4"
+    }
+  ]
+}

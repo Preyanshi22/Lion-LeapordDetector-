@@ -1,0 +1,239 @@
+{
+  "total_videos": 21,
+  "total_duration_sec": 699.35,
+  "total_frames": 20530,
+  "other_files": [],
+  "videos": [
+    {
+      "index": 1,
+      "rel_path": "AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 720,
+      "fps": 30.0,
+      "frame_count": 4783,
+      "duration_sec": 159.43,
+      "size_mb": 30.24
+    },
+    {
+      "index": 2,
+      "rel_path": "AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frame_count": 767,
+      "duration_sec": 25.57,
+      "size_mb": 5.39
+    },
+    {
+      "index": 3,
+      "rel_path": "AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frame_count": 1352,
+      "duration_sec": 45.07,
+      "size_mb": 14.05
+    },
+    {
+      "index": 4,
+      "rel_path": "AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 25.0,
+      "frame_count": 825,
+      "duration_sec": 33.0,
+      "size_mb": 2.8
+    },
+    {
+      "index": 5,
+      "rel_path": "AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frame_count": 383,
+      "duration_sec": 12.77,
+      "size_mb": 5.34
+    },
+    {
+      "index": 6,
+      "rel_path": "AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frame_count": 1335,
+      "duration_sec": 44.5,
+      "size_mb": 9.75
+    },
+    {
+      "index": 7,
+      "rel_path": "CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi",
+      "status": "OK",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "frame_count": 1064,
+      "duration_sec": 42.56,
+      "size_mb": 21.3
+    },
+    {
+      "index": 8,
+      "rel_path": "Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor\ud83d\udc15 #new #rottweiler .mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frame_count": 1547,
+      "duration_sec": 51.57,
+      "size_mb": 6.89
+    },
+    {
+      "index": 9,
+      "rel_path": "RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi",
+      "status": "OK",
+      "width": 1920,
+      "height": 1080,
+      "fps": 18.0,
+      "frame_count": 451,
+      "duration_sec": 25.06,
+      "size_mb": 6.25
+    },
+    {
+      "index": 10,
+      "rel_path": "VID_20260628_171536465.mp4",
+      "status": "OK",
+      "width": 1920,
+      "height": 1080,
+      "fps": 56.22,
+      "frame_count": 510,
+      "duration_sec": 9.07,
+      "size_mb": 22.92
+    },
+    {
+      "index": 11,
+      "rel_path": "Video-39954.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frame_count": 615,
+      "duration_sec": 20.5,
+      "size_mb": 8.42
+    },
+    {
+      "index": 12,
+      "rel_path": "Video-61561.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frame_count": 718,
+      "duration_sec": 23.93,
+      "size_mb": 8.13
+    },
+    {
+      "index": 13,
+      "rel_path": "WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4",
+      "status": "OK",
+      "width": 478,
+      "height": 850,
+      "fps": 30.0,
+      "frame_count": 596,
+      "duration_sec": 19.87,
+      "size_mb": 3.91
+    },
+    {
+      "index": 14,
+      "rel_path": "WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4",
+      "status": "OK",
+      "width": 478,
+      "height": 850,
+      "fps": 30.0,
+      "frame_count": 289,
+      "duration_sec": 9.63,
+      "size_mb": 1.73
+    },
+    {
+      "index": 15,
+      "rel_path": "WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4",
+      "status": "OK",
+      "width": 478,
+      "height": 850,
+      "fps": 29.5,
+      "frame_count": 542,
+      "duration_sec": 18.37,
+      "size_mb": 4.19
+    },
+    {
+      "index": 16,
+      "rel_path": "WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4",
+      "status": "OK",
+      "width": 478,
+      "height": 850,
+      "fps": 30.0,
+      "frame_count": 1271,
+      "duration_sec": 42.37,
+      "size_mb": 9.6
+    },
+    {
+      "index": 17,
+      "rel_path": "WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4",
+      "status": "OK",
+      "width": 478,
+      "height": 850,
+      "fps": 30.0,
+      "frame_count": 320,
+      "duration_sec": 10.67,
+      "size_mb": 2.41
+    },
+    {
+      "index": 18,
+      "rel_path": "WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frame_count": 477,
+      "duration_sec": 15.9,
+      "size_mb": 3.1
+    },
+    {
+      "index": 19,
+      "rel_path": "WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 720,
+      "fps": 30.0,
+      "frame_count": 713,
+      "duration_sec": 23.77,
+      "size_mb": 1.84
+    },
+    {
+      "index": 20,
+      "rel_path": "WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4",
+      "status": "OK",
+      "width": 478,
+      "height": 850,
+      "fps": 30.0,
+      "frame_count": 1610,
+      "duration_sec": 53.67,
+      "size_mb": 9.78
+    },
+    {
+      "index": 21,
+      "rel_path": "\ud83e\udd81\ud83d\ude0c.mp4",
+      "status": "OK",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frame_count": 362,
+      "duration_sec": 12.07,
+      "size_mb": 5.46
+    }
+  ]
+}

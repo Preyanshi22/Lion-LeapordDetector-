@@ -1,0 +1,30 @@
+{
+  "total_images": 448,
+  "under_1000_limit": true,
+  "splits": {
+    "train": {
+      "total": 277,
+      "labeled_positive": 266,
+      "verified_negative": 11,
+      "lion_boxes": 262,
+      "leopard_boxes": 120,
+      "both_species_imgs": 13
+    },
+    "val": {
+      "total": 81,
+      "labeled_positive": 76,
+      "verified_negative": 5,
+      "lion_boxes": 75,
+      "leopard_boxes": 67,
+      "both_species_imgs": 0
+    },
+    "test": {
+      "total": 90,
+      "labeled_positive": 90,
+      "verified_negative": 0,
+      "lion_boxes": 47,
+      "leopard_boxes": 56,
+      "both_species_imgs": 0
+    }
+  }
+}

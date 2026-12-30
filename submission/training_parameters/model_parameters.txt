@@ -1,0 +1,142 @@
+AI WILDLIFE DETECTION PROJECT - MODEL PARAMETERS (ONE-FILE SUMMARY)
+==================================================================
+Model Architecture : YOLO11s (yolo11s.pt pretrained -> custom 2-class head: 0=Lion, 1=Leopard)
+Model Complexity   : 100 fused layers | 9,413,574 parameters | 21.4 GFLOPs
+Selected Run       : exp4_yolo11s_640_converged (best checkpoint at epoch 54 / 85)
+Dataset            : 448 total images (<1000 limit): train=277, val=81, test=90 (video-level split)
+Hardware           : NVIDIA GeForce RTX 3050 6GB Laptop GPU (torch 2.14.1+cu126, Ultralytics 8.4.247)
+
+KEY TRAINING PARAMETERS:
+- epochs: 85 (patience: 0)
+- imgsz: 640 | batch: 16
+- optimizer: AdamW | lr0: 0.0015 | lrf: 0.01 | cos_lr: true | momentum: 0.937 | weight_decay: 0.0005
+- warmup_epochs: 3.0 | warmup_momentum: 0.8 | warmup_bias_lr: 0.1
+- box: 7.5 | cls: 0.5 | dfl: 1.5 | amp: true | seed: 42
+- Augmentations (on-the-fly): mosaic=1.0, mixup=0.05, close_mosaic=15, scale=0.5, translate=0.1,
+  fliplr=0.5, hsv_h=0.015, hsv_s=0.6, hsv_v=0.4, erasing=0.1
+- Inference/NMS: agnostic_nms=false
+
+EVALUATION SUMMARY:
+- Validation (81 imgs, 142 instances): P=0.6111, R=0.5075, mAP@50=0.5287, mAP@50-95=0.2511
+- Held-Out Test (90 imgs, 103 instances): P=0.9054, R=0.6286, mAP@50=0.6971, mAP@50-95=0.3524
+  * Lion    -> P=0.8902, R=0.4894, AP@50=0.5747, AP@50-95=0.2954
+  * Leopard -> P=0.9206, R=0.7679, AP@50=0.8195, AP@50-95=0.4093
+
+FULL ULTRALYTICS args.yaml:
+---------------------------
+task: detect
+mode: train
+model: c:\WildLife\weights\yolo11s.pt
+data: c:\WildLife\dataset_clean\data.yaml
+epochs: 85
+time: null
+patience: 0
+batch: 16
+imgsz: 640
+save: true
+save_period: -1
+cache: ram
+device: "0"
+workers: 0
+project: c:\WildLife\runs
+name: exp4_yolo11s_640_converged
+exist_ok: true
+pretrained: true
+cls_remap: true
+optimizer: AdamW
+verbose: true
+seed: 42
+deterministic: true
+single_cls: false
+rect: false
+cos_lr: true
+close_mosaic: 15
+resume: false
+amp: true
+fraction: 1.0
+profile: false
+freeze: null
+multi_scale: 0.0
+compile: false
+channels_last: null
+overlap_mask: true
+mask_ratio: 4
+dropout: 0.0
+val: true
+split: val
+save_json: false
+conf: null
+iou: null
+max_det: null
+quantize: null
+dnn: false
+plots: true
+nms: null
+tile: false
+tile_overlap: 0.2
+source: null
+vid_stride: 1
+stream_buffer: false
+visualize: false
+augment: false
+agnostic_nms: false
+classes: null
+retina_masks: true
+embed: null
+show: false
+save_frames: false
+save_txt: false
+save_conf: false
+save_crop: false
+show_labels: true
+show_conf: true
+show_boxes: true
+line_width: null
+format: torchscript
+optimize: false
+dynamic: false
+simplify: true
+opset: null
+workspace: null
+lr0: 0.0015
+lrf: 0.01
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.1
+distill_model: null
+dis: 6.0
+box: 7.5
+cls: 0.5
+cls_pw: 0.0
+dfl: 1.5
+pose: 12.0
+kobj: 1.0
+rle: 1.0
+angle: 1.0
+dlog: 1.0
+dgrad: 0.5
+dlam: 1.0
+nbs: 64
+hsv_h: 0.015
+hsv_s: 0.6
+hsv_v: 0.4
+degrees: 0.0
+translate: 0.1
+scale: 0.5
+shear: 0.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.5
+bgr: 0.0
+mosaic: 1.0
+mixup: 0.05
+cutmix: 0.0
+copy_paste: 0.0
+copy_paste_mode: flip
+auto_augment: randaugment
+erasing: 0.1
+cfg: null
+tracker: ultralytics-tracker.yaml
+save_dir: C:\WildLife\runs\exp4_yolo11s_640_converged

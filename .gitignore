@@ -1,0 +1,38 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ultralytics/
+.pytest_cache/
+
+# Raw source videos and intermediate working files
+raw_videos/
+dataset/
+dataset_clean/
+runs/
+weights/
+test_outputs/
+live_out/
+*.cache
+
+# Large video binaries and duplicate model exports (>25 MB / regenerated easily)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.onnx
+*.pth
+
+# Local personal prep notes
+ROUND2_PREP.md
+TOMORROW_CHEATSHEET.md
+ZERO_TO_READY.md
+STATUS.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,35 @@
+{
+  "total_images": 840,
+  "under_1000_limit": true,
+  "splits": {
+    "train": {
+      "images": 590,
+      "unreviewed": 0,
+      "empty_bg": 324,
+      "lion_boxes": 262,
+      "leopard_boxes": 120,
+      "lion_images": 161,
+      "leopard_images": 118
+    },
+    "val": {
+      "images": 130,
+      "unreviewed": 0,
+      "empty_bg": 54,
+      "lion_boxes": 76,
+      "leopard_boxes": 66,
+      "lion_images": 34,
+      "leopard_images": 42
+    },
+    "test": {
+      "images": 120,
+      "unreviewed": 0,
+      "empty_bg": 30,
+      "lion_boxes": 47,
+      "leopard_boxes": 56,
+      "lion_images": 40,
+      "leopard_images": 50
+    }
+  },
+  "error_count": 0,
+  "errors": []
+}

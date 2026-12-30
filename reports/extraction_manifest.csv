@@ -1,0 +1,841 @@
+stem,split,video_index,video_file,frame_idx,sharpness,image_path
+v01_f000000,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,0,1841.46,c:\WildLife\dataset\images\train\v01_f000000.jpg
+v01_f000024,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,24,1746.12,c:\WildLife\dataset\images\train\v01_f000024.jpg
+v01_f000056,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,56,1836.42,c:\WildLife\dataset\images\train\v01_f000056.jpg
+v01_f000080,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,80,1929.32,c:\WildLife\dataset\images\train\v01_f000080.jpg
+v01_f000112,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,112,1295.99,c:\WildLife\dataset\images\train\v01_f000112.jpg
+v01_f000136,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,136,1279.95,c:\WildLife\dataset\images\train\v01_f000136.jpg
+v01_f000168,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,168,1280.97,c:\WildLife\dataset\images\train\v01_f000168.jpg
+v01_f000192,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,192,1286.49,c:\WildLife\dataset\images\train\v01_f000192.jpg
+v01_f000224,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,224,1244.36,c:\WildLife\dataset\images\train\v01_f000224.jpg
+v01_f000256,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,256,1130.91,c:\WildLife\dataset\images\train\v01_f000256.jpg
+v01_f000296,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,296,994.6,c:\WildLife\dataset\images\train\v01_f000296.jpg
+v01_f000352,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,352,2207.13,c:\WildLife\dataset\images\train\v01_f000352.jpg
+v01_f000376,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,376,2307.7,c:\WildLife\dataset\images\train\v01_f000376.jpg
+v01_f000424,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,424,1666.6,c:\WildLife\dataset\images\train\v01_f000424.jpg
+v01_f000536,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,536,1090.8,c:\WildLife\dataset\images\train\v01_f000536.jpg
+v01_f000704,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,704,996.82,c:\WildLife\dataset\images\train\v01_f000704.jpg
+v01_f000736,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,736,1026.22,c:\WildLife\dataset\images\train\v01_f000736.jpg
+v01_f000760,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,760,1024.17,c:\WildLife\dataset\images\train\v01_f000760.jpg
+v01_f000952,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,952,1912.25,c:\WildLife\dataset\images\train\v01_f000952.jpg
+v01_f000976,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,976,2147.11,c:\WildLife\dataset\images\train\v01_f000976.jpg
+v01_f001008,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1008,2249.8,c:\WildLife\dataset\images\train\v01_f001008.jpg
+v01_f001032,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1032,991.83,c:\WildLife\dataset\images\train\v01_f001032.jpg
+v01_f001064,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1064,1782.6,c:\WildLife\dataset\images\train\v01_f001064.jpg
+v01_f001096,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1096,1782.02,c:\WildLife\dataset\images\train\v01_f001096.jpg
+v01_f001120,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1120,1136.03,c:\WildLife\dataset\images\train\v01_f001120.jpg
+v01_f001152,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1152,1067.04,c:\WildLife\dataset\images\train\v01_f001152.jpg
+v01_f001176,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1176,1066.44,c:\WildLife\dataset\images\train\v01_f001176.jpg
+v01_f001208,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1208,1343.85,c:\WildLife\dataset\images\train\v01_f001208.jpg
+v01_f001232,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1232,1340.94,c:\WildLife\dataset\images\train\v01_f001232.jpg
+v01_f001264,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1264,1091.92,c:\WildLife\dataset\images\train\v01_f001264.jpg
+v01_f001296,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1296,1115.89,c:\WildLife\dataset\images\train\v01_f001296.jpg
+v01_f001320,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1320,1119.57,c:\WildLife\dataset\images\train\v01_f001320.jpg
+v01_f001352,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1352,1145.77,c:\WildLife\dataset\images\train\v01_f001352.jpg
+v01_f001376,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1376,1060.26,c:\WildLife\dataset\images\train\v01_f001376.jpg
+v01_f001408,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1408,990.11,c:\WildLife\dataset\images\train\v01_f001408.jpg
+v01_f001432,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1432,1032.59,c:\WildLife\dataset\images\train\v01_f001432.jpg
+v01_f001512,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1512,1093.59,c:\WildLife\dataset\images\train\v01_f001512.jpg
+v01_f001544,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1544,1197.55,c:\WildLife\dataset\images\train\v01_f001544.jpg
+v01_f001616,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1616,1720.8,c:\WildLife\dataset\images\train\v01_f001616.jpg
+v01_f001648,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1648,2149.57,c:\WildLife\dataset\images\train\v01_f001648.jpg
+v01_f001704,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1704,2474.88,c:\WildLife\dataset\images\train\v01_f001704.jpg
+v01_f001736,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1736,2080.3,c:\WildLife\dataset\images\train\v01_f001736.jpg
+v01_f001760,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1760,2243.92,c:\WildLife\dataset\images\train\v01_f001760.jpg
+v01_f001800,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1800,2470.62,c:\WildLife\dataset\images\train\v01_f001800.jpg
+v01_f001832,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1832,2468.82,c:\WildLife\dataset\images\train\v01_f001832.jpg
+v01_f001856,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1856,2498.89,c:\WildLife\dataset\images\train\v01_f001856.jpg
+v01_f001888,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1888,2548.12,c:\WildLife\dataset\images\train\v01_f001888.jpg
+v01_f001912,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1912,2449.44,c:\WildLife\dataset\images\train\v01_f001912.jpg
+v01_f001984,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,1984,1158.39,c:\WildLife\dataset\images\train\v01_f001984.jpg
+v01_f002008,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2008,1158.3,c:\WildLife\dataset\images\train\v01_f002008.jpg
+v01_f002040,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2040,2931.36,c:\WildLife\dataset\images\train\v01_f002040.jpg
+v01_f002112,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2112,2955.09,c:\WildLife\dataset\images\train\v01_f002112.jpg
+v01_f002240,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2240,1514.4,c:\WildLife\dataset\images\train\v01_f002240.jpg
+v01_f002416,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2416,1409.07,c:\WildLife\dataset\images\train\v01_f002416.jpg
+v01_f002472,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2472,1407.98,c:\WildLife\dataset\images\train\v01_f002472.jpg
+v01_f002504,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2504,1632.46,c:\WildLife\dataset\images\train\v01_f002504.jpg
+v01_f002528,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2528,1785.58,c:\WildLife\dataset\images\train\v01_f002528.jpg
+v01_f002616,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2616,1731.07,c:\WildLife\dataset\images\train\v01_f002616.jpg
+v01_f002640,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2640,1816.59,c:\WildLife\dataset\images\train\v01_f002640.jpg
+v01_f002672,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2672,1812.61,c:\WildLife\dataset\images\train\v01_f002672.jpg
+v01_f002704,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2704,1887.13,c:\WildLife\dataset\images\train\v01_f002704.jpg
+v01_f002776,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2776,1830.74,c:\WildLife\dataset\images\train\v01_f002776.jpg
+v01_f002888,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,2888,1530.57,c:\WildLife\dataset\images\train\v01_f002888.jpg
+v01_f003016,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3016,1318.33,c:\WildLife\dataset\images\train\v01_f003016.jpg
+v01_f003048,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3048,2246.78,c:\WildLife\dataset\images\train\v01_f003048.jpg
+v01_f003072,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3072,1991.81,c:\WildLife\dataset\images\train\v01_f003072.jpg
+v01_f003104,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3104,2879.19,c:\WildLife\dataset\images\train\v01_f003104.jpg
+v01_f003136,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3136,2343.96,c:\WildLife\dataset\images\train\v01_f003136.jpg
+v01_f003160,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3160,1286.69,c:\WildLife\dataset\images\train\v01_f003160.jpg
+v01_f003192,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3192,1404.94,c:\WildLife\dataset\images\train\v01_f003192.jpg
+v01_f003216,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3216,1776.62,c:\WildLife\dataset\images\train\v01_f003216.jpg
+v01_f003248,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3248,1135.73,c:\WildLife\dataset\images\train\v01_f003248.jpg
+v01_f003272,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3272,1155.98,c:\WildLife\dataset\images\train\v01_f003272.jpg
+v01_f003304,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3304,1656.94,c:\WildLife\dataset\images\train\v01_f003304.jpg
+v01_f003336,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3336,1406.44,c:\WildLife\dataset\images\train\v01_f003336.jpg
+v01_f003360,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3360,1355.32,c:\WildLife\dataset\images\train\v01_f003360.jpg
+v01_f003448,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3448,3879.27,c:\WildLife\dataset\images\train\v01_f003448.jpg
+v01_f003640,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3640,2391.66,c:\WildLife\dataset\images\train\v01_f003640.jpg
+v01_f003672,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3672,1100.38,c:\WildLife\dataset\images\train\v01_f003672.jpg
+v01_f003696,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3696,1223.84,c:\WildLife\dataset\images\train\v01_f003696.jpg
+v01_f003728,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3728,1512.54,c:\WildLife\dataset\images\train\v01_f003728.jpg
+v01_f003760,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3760,1524.6,c:\WildLife\dataset\images\train\v01_f003760.jpg
+v01_f003784,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3784,1607.79,c:\WildLife\dataset\images\train\v01_f003784.jpg
+v01_f003816,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3816,1030.35,c:\WildLife\dataset\images\train\v01_f003816.jpg
+v01_f003856,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3856,1124.97,c:\WildLife\dataset\images\train\v01_f003856.jpg
+v01_f003888,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3888,1034.78,c:\WildLife\dataset\images\train\v01_f003888.jpg
+v01_f003968,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,3968,1897.0,c:\WildLife\dataset\images\train\v01_f003968.jpg
+v01_f004000,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4000,2005.85,c:\WildLife\dataset\images\train\v01_f004000.jpg
+v01_f004032,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4032,2040.98,c:\WildLife\dataset\images\train\v01_f004032.jpg
+v01_f004056,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4056,2016.24,c:\WildLife\dataset\images\train\v01_f004056.jpg
+v01_f004088,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4088,1910.13,c:\WildLife\dataset\images\train\v01_f004088.jpg
+v01_f004112,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4112,1314.38,c:\WildLife\dataset\images\train\v01_f004112.jpg
+v01_f004144,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4144,1224.8,c:\WildLife\dataset\images\train\v01_f004144.jpg
+v01_f004168,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4168,1230.03,c:\WildLife\dataset\images\train\v01_f004168.jpg
+v01_f004224,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4224,1058.24,c:\WildLife\dataset\images\train\v01_f004224.jpg
+v01_f004280,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4280,1032.11,c:\WildLife\dataset\images\train\v01_f004280.jpg
+v01_f004304,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4304,1069.89,c:\WildLife\dataset\images\train\v01_f004304.jpg
+v01_f004336,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4336,1141.68,c:\WildLife\dataset\images\train\v01_f004336.jpg
+v01_f004360,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4360,1127.1,c:\WildLife\dataset\images\train\v01_f004360.jpg
+v01_f004392,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4392,1116.26,c:\WildLife\dataset\images\train\v01_f004392.jpg
+v01_f004456,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4456,1463.24,c:\WildLife\dataset\images\train\v01_f004456.jpg
+v01_f004488,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4488,1606.69,c:\WildLife\dataset\images\train\v01_f004488.jpg
+v01_f004520,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4520,1650.04,c:\WildLife\dataset\images\train\v01_f004520.jpg
+v01_f004544,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4544,1895.49,c:\WildLife\dataset\images\train\v01_f004544.jpg
+v01_f004576,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4576,1876.29,c:\WildLife\dataset\images\train\v01_f004576.jpg
+v01_f004600,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4600,1896.13,c:\WildLife\dataset\images\train\v01_f004600.jpg
+v01_f004640,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4640,3134.93,c:\WildLife\dataset\images\train\v01_f004640.jpg
+v01_f004672,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4672,3098.12,c:\WildLife\dataset\images\train\v01_f004672.jpg
+v01_f004704,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4704,3001.59,c:\WildLife\dataset\images\train\v01_f004704.jpg
+v01_f004768,train,1,AQM79iDrF9d5BE3BGYXemLN92OTukjeV8A70L3i1uW4yRY-r8NdCPgXKiOVYRjHEH0-w_JRvbk6IbSdke4q4FrYXrD_kLykhrc53-ng.mp4,4768,2914.27,c:\WildLife\dataset\images\train\v01_f004768.jpg
+v02_f000000,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,0,3730.8,c:\WildLife\dataset\images\train\v02_f000000.jpg
+v02_f000008,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,8,3591.39,c:\WildLife\dataset\images\train\v02_f000008.jpg
+v02_f000024,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,24,3608.76,c:\WildLife\dataset\images\train\v02_f000024.jpg
+v02_f000040,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,40,3613.29,c:\WildLife\dataset\images\train\v02_f000040.jpg
+v02_f000056,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,56,3660.83,c:\WildLife\dataset\images\train\v02_f000056.jpg
+v02_f000080,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,80,3711.1,c:\WildLife\dataset\images\train\v02_f000080.jpg
+v02_f000096,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,96,3651.63,c:\WildLife\dataset\images\train\v02_f000096.jpg
+v02_f000120,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,120,3682.32,c:\WildLife\dataset\images\train\v02_f000120.jpg
+v02_f000136,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,136,3647.9,c:\WildLife\dataset\images\train\v02_f000136.jpg
+v02_f000168,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,168,3716.51,c:\WildLife\dataset\images\train\v02_f000168.jpg
+v02_f000184,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,184,3655.76,c:\WildLife\dataset\images\train\v02_f000184.jpg
+v02_f000200,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,200,3586.73,c:\WildLife\dataset\images\train\v02_f000200.jpg
+v02_f000208,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,208,3565.01,c:\WildLife\dataset\images\train\v02_f000208.jpg
+v02_f000224,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,224,3582.13,c:\WildLife\dataset\images\train\v02_f000224.jpg
+v02_f000240,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,240,3543.85,c:\WildLife\dataset\images\train\v02_f000240.jpg
+v02_f000256,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,256,3437.67,c:\WildLife\dataset\images\train\v02_f000256.jpg
+v02_f000272,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,272,3509.34,c:\WildLife\dataset\images\train\v02_f000272.jpg
+v02_f000280,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,280,3445.54,c:\WildLife\dataset\images\train\v02_f000280.jpg
+v02_f000296,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,296,3370.16,c:\WildLife\dataset\images\train\v02_f000296.jpg
+v02_f000312,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,312,3655.91,c:\WildLife\dataset\images\train\v02_f000312.jpg
+v02_f000336,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,336,4070.03,c:\WildLife\dataset\images\train\v02_f000336.jpg
+v02_f000368,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,368,3849.26,c:\WildLife\dataset\images\train\v02_f000368.jpg
+v02_f000384,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,384,3834.69,c:\WildLife\dataset\images\train\v02_f000384.jpg
+v02_f000392,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,392,3802.52,c:\WildLife\dataset\images\train\v02_f000392.jpg
+v02_f000408,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,408,3644.06,c:\WildLife\dataset\images\train\v02_f000408.jpg
+v02_f000424,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,424,3515.59,c:\WildLife\dataset\images\train\v02_f000424.jpg
+v02_f000440,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,440,3509.58,c:\WildLife\dataset\images\train\v02_f000440.jpg
+v02_f000456,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,456,3498.31,c:\WildLife\dataset\images\train\v02_f000456.jpg
+v02_f000464,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,464,3556.67,c:\WildLife\dataset\images\train\v02_f000464.jpg
+v02_f000480,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,480,3600.74,c:\WildLife\dataset\images\train\v02_f000480.jpg
+v02_f000496,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,496,3562.23,c:\WildLife\dataset\images\train\v02_f000496.jpg
+v02_f000512,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,512,3609.7,c:\WildLife\dataset\images\train\v02_f000512.jpg
+v02_f000528,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,528,3115.22,c:\WildLife\dataset\images\train\v02_f000528.jpg
+v02_f000568,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,568,2136.21,c:\WildLife\dataset\images\train\v02_f000568.jpg
+v02_f000576,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,576,2147.44,c:\WildLife\dataset\images\train\v02_f000576.jpg
+v02_f000592,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,592,2195.77,c:\WildLife\dataset\images\train\v02_f000592.jpg
+v02_f000608,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,608,2231.02,c:\WildLife\dataset\images\train\v02_f000608.jpg
+v02_f000632,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,632,2270.46,c:\WildLife\dataset\images\train\v02_f000632.jpg
+v02_f000648,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,648,2204.56,c:\WildLife\dataset\images\train\v02_f000648.jpg
+v02_f000672,train,2,AQO0VHk8w1eIWTgOD6-4082ZAEyPOlHoVQFEEZa91KX_pp7Q18fH4dTBdZqp1yG80vm2Jr45w-YKUYrLnmHwfA5vO_SdrCrOeedZU6U.mp4,672,2209.75,c:\WildLife\dataset\images\train\v02_f000672.jpg
+v03_f000000,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,0,2179.43,c:\WildLife\dataset\images\val\v03_f000000.jpg
+v03_f000016,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,16,2124.53,c:\WildLife\dataset\images\val\v03_f000016.jpg
+v03_f000032,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,32,2118.46,c:\WildLife\dataset\images\val\v03_f000032.jpg
+v03_f000080,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,80,1015.43,c:\WildLife\dataset\images\val\v03_f000080.jpg
+v03_f000112,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,112,1971.79,c:\WildLife\dataset\images\val\v03_f000112.jpg
+v03_f000128,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,128,2131.32,c:\WildLife\dataset\images\val\v03_f000128.jpg
+v03_f000152,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,152,1666.68,c:\WildLife\dataset\images\val\v03_f000152.jpg
+v03_f000176,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,176,1034.2,c:\WildLife\dataset\images\val\v03_f000176.jpg
+v03_f000232,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,232,1944.41,c:\WildLife\dataset\images\val\v03_f000232.jpg
+v03_f000296,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,296,959.85,c:\WildLife\dataset\images\val\v03_f000296.jpg
+v03_f000312,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,312,1134.84,c:\WildLife\dataset\images\val\v03_f000312.jpg
+v03_f000360,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,360,1117.89,c:\WildLife\dataset\images\val\v03_f000360.jpg
+v03_f000384,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,384,2277.54,c:\WildLife\dataset\images\val\v03_f000384.jpg
+v03_f000400,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,400,2221.14,c:\WildLife\dataset\images\val\v03_f000400.jpg
+v03_f000416,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,416,2059.34,c:\WildLife\dataset\images\val\v03_f000416.jpg
+v03_f000440,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,440,2096.36,c:\WildLife\dataset\images\val\v03_f000440.jpg
+v03_f000456,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,456,1584.8,c:\WildLife\dataset\images\val\v03_f000456.jpg
+v03_f000496,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,496,3109.33,c:\WildLife\dataset\images\val\v03_f000496.jpg
+v03_f000512,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,512,3195.33,c:\WildLife\dataset\images\val\v03_f000512.jpg
+v03_f000528,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,528,2746.94,c:\WildLife\dataset\images\val\v03_f000528.jpg
+v03_f000560,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,560,1062.91,c:\WildLife\dataset\images\val\v03_f000560.jpg
+v03_f000576,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,576,1067.85,c:\WildLife\dataset\images\val\v03_f000576.jpg
+v03_f000592,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,592,1122.73,c:\WildLife\dataset\images\val\v03_f000592.jpg
+v03_f000616,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,616,2930.56,c:\WildLife\dataset\images\val\v03_f000616.jpg
+v03_f000632,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,632,3070.95,c:\WildLife\dataset\images\val\v03_f000632.jpg
+v03_f000664,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,664,3272.7,c:\WildLife\dataset\images\val\v03_f000664.jpg
+v03_f000688,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,688,3928.17,c:\WildLife\dataset\images\val\v03_f000688.jpg
+v03_f000704,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,704,3755.89,c:\WildLife\dataset\images\val\v03_f000704.jpg
+v03_f000720,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,720,3079.94,c:\WildLife\dataset\images\val\v03_f000720.jpg
+v03_f000744,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,744,3106.91,c:\WildLife\dataset\images\val\v03_f000744.jpg
+v03_f000760,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,760,3161.85,c:\WildLife\dataset\images\val\v03_f000760.jpg
+v03_f000784,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,784,2808.5,c:\WildLife\dataset\images\val\v03_f000784.jpg
+v03_f000800,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,800,2501.58,c:\WildLife\dataset\images\val\v03_f000800.jpg
+v03_f000816,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,816,1526.3,c:\WildLife\dataset\images\val\v03_f000816.jpg
+v03_f000840,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,840,1687.71,c:\WildLife\dataset\images\val\v03_f000840.jpg
+v03_f000856,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,856,3385.95,c:\WildLife\dataset\images\val\v03_f000856.jpg
+v03_f000872,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,872,3409.31,c:\WildLife\dataset\images\val\v03_f000872.jpg
+v03_f000896,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,896,2386.29,c:\WildLife\dataset\images\val\v03_f000896.jpg
+v03_f000912,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,912,1676.7,c:\WildLife\dataset\images\val\v03_f000912.jpg
+v03_f000928,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,928,1728.22,c:\WildLife\dataset\images\val\v03_f000928.jpg
+v03_f000952,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,952,2082.56,c:\WildLife\dataset\images\val\v03_f000952.jpg
+v03_f000976,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,976,1953.29,c:\WildLife\dataset\images\val\v03_f000976.jpg
+v03_f001008,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1008,2300.13,c:\WildLife\dataset\images\val\v03_f001008.jpg
+v03_f001032,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1032,2765.24,c:\WildLife\dataset\images\val\v03_f001032.jpg
+v03_f001048,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1048,2427.8,c:\WildLife\dataset\images\val\v03_f001048.jpg
+v03_f001080,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1080,3446.57,c:\WildLife\dataset\images\val\v03_f001080.jpg
+v03_f001096,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1096,3359.85,c:\WildLife\dataset\images\val\v03_f001096.jpg
+v03_f001112,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1112,2309.26,c:\WildLife\dataset\images\val\v03_f001112.jpg
+v03_f001136,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1136,1680.96,c:\WildLife\dataset\images\val\v03_f001136.jpg
+v03_f001152,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1152,1741.45,c:\WildLife\dataset\images\val\v03_f001152.jpg
+v03_f001168,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1168,2277.09,c:\WildLife\dataset\images\val\v03_f001168.jpg
+v03_f001192,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1192,2275.21,c:\WildLife\dataset\images\val\v03_f001192.jpg
+v03_f001208,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1208,2284.1,c:\WildLife\dataset\images\val\v03_f001208.jpg
+v03_f001224,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1224,2788.81,c:\WildLife\dataset\images\val\v03_f001224.jpg
+v03_f001248,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1248,2909.13,c:\WildLife\dataset\images\val\v03_f001248.jpg
+v03_f001264,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1264,2312.42,c:\WildLife\dataset\images\val\v03_f001264.jpg
+v03_f001280,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1280,2265.94,c:\WildLife\dataset\images\val\v03_f001280.jpg
+v03_f001304,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1304,3313.45,c:\WildLife\dataset\images\val\v03_f001304.jpg
+v03_f001320,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1320,2037.45,c:\WildLife\dataset\images\val\v03_f001320.jpg
+v03_f001344,val,3,AQOezIi0uFCOoCnhOmP4ZAXFwMElfPcBVueHdR74sJ_erYutNL8qFsdTcOpg_wvHQ6K75zY7z0fWLXUKAFsMwFLDZPoBkd7nwejncfM.mp4,1344,3980.88,c:\WildLife\dataset\images\val\v03_f001344.jpg
+v04_f000000,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,0,1651.44,c:\WildLife\dataset\images\train\v04_f000000.jpg
+v04_f000006,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,6,1640.54,c:\WildLife\dataset\images\train\v04_f000006.jpg
+v04_f000030,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,30,1585.32,c:\WildLife\dataset\images\train\v04_f000030.jpg
+v04_f000054,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,54,1580.17,c:\WildLife\dataset\images\train\v04_f000054.jpg
+v04_f000078,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,78,1568.38,c:\WildLife\dataset\images\train\v04_f000078.jpg
+v04_f000132,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,132,1631.43,c:\WildLife\dataset\images\train\v04_f000132.jpg
+v04_f000180,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,180,1656.63,c:\WildLife\dataset\images\train\v04_f000180.jpg
+v04_f000204,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,204,1592.69,c:\WildLife\dataset\images\train\v04_f000204.jpg
+v04_f000228,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,228,1595.33,c:\WildLife\dataset\images\train\v04_f000228.jpg
+v04_f000252,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,252,1592.01,c:\WildLife\dataset\images\train\v04_f000252.jpg
+v04_f000282,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,282,1602.58,c:\WildLife\dataset\images\train\v04_f000282.jpg
+v04_f000318,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,318,1613.46,c:\WildLife\dataset\images\train\v04_f000318.jpg
+v04_f000342,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,342,1615.31,c:\WildLife\dataset\images\train\v04_f000342.jpg
+v04_f000408,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,408,1587.38,c:\WildLife\dataset\images\train\v04_f000408.jpg
+v04_f000462,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,462,1545.59,c:\WildLife\dataset\images\train\v04_f000462.jpg
+v04_f000498,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,498,1577.53,c:\WildLife\dataset\images\train\v04_f000498.jpg
+v04_f000510,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,510,1544.98,c:\WildLife\dataset\images\train\v04_f000510.jpg
+v04_f000528,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,528,1690.83,c:\WildLife\dataset\images\train\v04_f000528.jpg
+v04_f000540,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,540,1629.33,c:\WildLife\dataset\images\train\v04_f000540.jpg
+v04_f000552,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,552,1579.2,c:\WildLife\dataset\images\train\v04_f000552.jpg
+v04_f000564,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,564,1632.4,c:\WildLife\dataset\images\train\v04_f000564.jpg
+v04_f000588,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,588,1619.89,c:\WildLife\dataset\images\train\v04_f000588.jpg
+v04_f000600,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,600,1587.7,c:\WildLife\dataset\images\train\v04_f000600.jpg
+v04_f000606,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,606,1591.95,c:\WildLife\dataset\images\train\v04_f000606.jpg
+v04_f000618,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,618,1616.32,c:\WildLife\dataset\images\train\v04_f000618.jpg
+v04_f000630,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,630,1646.48,c:\WildLife\dataset\images\train\v04_f000630.jpg
+v04_f000642,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,642,1632.09,c:\WildLife\dataset\images\train\v04_f000642.jpg
+v04_f000654,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,654,1600.95,c:\WildLife\dataset\images\train\v04_f000654.jpg
+v04_f000666,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,666,1570.31,c:\WildLife\dataset\images\train\v04_f000666.jpg
+v04_f000678,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,678,1625.6,c:\WildLife\dataset\images\train\v04_f000678.jpg
+v04_f000690,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,690,1596.37,c:\WildLife\dataset\images\train\v04_f000690.jpg
+v04_f000702,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,702,1671.44,c:\WildLife\dataset\images\train\v04_f000702.jpg
+v04_f000714,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,714,1649.49,c:\WildLife\dataset\images\train\v04_f000714.jpg
+v04_f000768,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,768,1622.74,c:\WildLife\dataset\images\train\v04_f000768.jpg
+v04_f000804,train,4,AQOIszydRkaQadNEqWUIQ2Nf5_GFXMIt5JHWNh25vbb_BBdDb0-hm3eEfZLQLP9i66KuxNJMKoCabCMp390xdL9FdZkI1kDGIJyKr2M.mp4,804,1718.81,c:\WildLife\dataset\images\train\v04_f000804.jpg
+v05_f000000,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,0,3298.07,c:\WildLife\dataset\images\train\v05_f000000.jpg
+v05_f000008,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,8,3346.57,c:\WildLife\dataset\images\train\v05_f000008.jpg
+v05_f000016,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,16,3287.62,c:\WildLife\dataset\images\train\v05_f000016.jpg
+v05_f000024,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,24,3136.13,c:\WildLife\dataset\images\train\v05_f000024.jpg
+v05_f000032,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,32,3293.37,c:\WildLife\dataset\images\train\v05_f000032.jpg
+v05_f000040,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,40,3349.02,c:\WildLife\dataset\images\train\v05_f000040.jpg
+v05_f000048,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,48,3418.82,c:\WildLife\dataset\images\train\v05_f000048.jpg
+v05_f000056,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,56,3457.74,c:\WildLife\dataset\images\train\v05_f000056.jpg
+v05_f000064,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,64,3463.99,c:\WildLife\dataset\images\train\v05_f000064.jpg
+v05_f000072,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,72,3447.45,c:\WildLife\dataset\images\train\v05_f000072.jpg
+v05_f000096,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,96,3452.17,c:\WildLife\dataset\images\train\v05_f000096.jpg
+v05_f000120,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,120,3445.99,c:\WildLife\dataset\images\train\v05_f000120.jpg
+v05_f000144,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,144,3378.11,c:\WildLife\dataset\images\train\v05_f000144.jpg
+v05_f000160,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,160,3474.93,c:\WildLife\dataset\images\train\v05_f000160.jpg
+v05_f000176,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,176,3484.57,c:\WildLife\dataset\images\train\v05_f000176.jpg
+v05_f000192,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,192,3521.7,c:\WildLife\dataset\images\train\v05_f000192.jpg
+v05_f000200,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,200,3729.24,c:\WildLife\dataset\images\train\v05_f000200.jpg
+v05_f000208,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,208,3787.09,c:\WildLife\dataset\images\train\v05_f000208.jpg
+v05_f000216,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,216,3642.57,c:\WildLife\dataset\images\train\v05_f000216.jpg
+v05_f000224,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,224,3647.38,c:\WildLife\dataset\images\train\v05_f000224.jpg
+v05_f000240,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,240,3560.15,c:\WildLife\dataset\images\train\v05_f000240.jpg
+v05_f000248,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,248,3670.18,c:\WildLife\dataset\images\train\v05_f000248.jpg
+v05_f000256,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,256,3649.17,c:\WildLife\dataset\images\train\v05_f000256.jpg
+v05_f000264,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,264,3608.61,c:\WildLife\dataset\images\train\v05_f000264.jpg
+v05_f000272,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,272,3495.89,c:\WildLife\dataset\images\train\v05_f000272.jpg
+v05_f000280,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,280,3539.11,c:\WildLife\dataset\images\train\v05_f000280.jpg
+v05_f000288,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,288,3468.24,c:\WildLife\dataset\images\train\v05_f000288.jpg
+v05_f000320,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,320,2675.69,c:\WildLife\dataset\images\train\v05_f000320.jpg
+v05_f000328,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,328,2675.02,c:\WildLife\dataset\images\train\v05_f000328.jpg
+v05_f000352,train,5,AQP2ctxyh3f30IyN-BDzwbrI46nZgQq3B5krbkk0-wisAKokVTw-96ZVZcg8T4GeHbULw4dANtLZANdoa6cKxrVhCzaxpHo39M_npAE.mp4,352,2682.84,c:\WildLife\dataset\images\train\v05_f000352.jpg
+v06_f000000,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,0,722.18,c:\WildLife\dataset\images\train\v06_f000000.jpg
+v06_f000016,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,16,779.24,c:\WildLife\dataset\images\train\v06_f000016.jpg
+v06_f000032,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,32,744.52,c:\WildLife\dataset\images\train\v06_f000032.jpg
+v06_f000048,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,48,584.15,c:\WildLife\dataset\images\train\v06_f000048.jpg
+v06_f000072,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,72,406.18,c:\WildLife\dataset\images\train\v06_f000072.jpg
+v06_f000088,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,88,377.74,c:\WildLife\dataset\images\train\v06_f000088.jpg
+v06_f000104,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,104,422.87,c:\WildLife\dataset\images\train\v06_f000104.jpg
+v06_f000120,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,120,482.93,c:\WildLife\dataset\images\train\v06_f000120.jpg
+v06_f000144,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,144,849.4,c:\WildLife\dataset\images\train\v06_f000144.jpg
+v06_f000168,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,168,846.1,c:\WildLife\dataset\images\train\v06_f000168.jpg
+v06_f000184,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,184,698.32,c:\WildLife\dataset\images\train\v06_f000184.jpg
+v06_f000208,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,208,516.68,c:\WildLife\dataset\images\train\v06_f000208.jpg
+v06_f000224,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,224,631.49,c:\WildLife\dataset\images\train\v06_f000224.jpg
+v06_f000240,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,240,664.8,c:\WildLife\dataset\images\train\v06_f000240.jpg
+v06_f000256,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,256,695.37,c:\WildLife\dataset\images\train\v06_f000256.jpg
+v06_f000280,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,280,676.97,c:\WildLife\dataset\images\train\v06_f000280.jpg
+v06_f000296,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,296,611.7,c:\WildLife\dataset\images\train\v06_f000296.jpg
+v06_f000312,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,312,521.71,c:\WildLife\dataset\images\train\v06_f000312.jpg
+v06_f000336,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,336,550.13,c:\WildLife\dataset\images\train\v06_f000336.jpg
+v06_f000352,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,352,494.41,c:\WildLife\dataset\images\train\v06_f000352.jpg
+v06_f000368,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,368,561.0,c:\WildLife\dataset\images\train\v06_f000368.jpg
+v06_f000384,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,384,573.18,c:\WildLife\dataset\images\train\v06_f000384.jpg
+v06_f000408,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,408,483.27,c:\WildLife\dataset\images\train\v06_f000408.jpg
+v06_f000424,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,424,606.06,c:\WildLife\dataset\images\train\v06_f000424.jpg
+v06_f000440,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,440,554.56,c:\WildLife\dataset\images\train\v06_f000440.jpg
+v06_f000456,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,456,464.68,c:\WildLife\dataset\images\train\v06_f000456.jpg
+v06_f000480,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,480,452.55,c:\WildLife\dataset\images\train\v06_f000480.jpg
+v06_f000496,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,496,411.43,c:\WildLife\dataset\images\train\v06_f000496.jpg
+v06_f000512,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,512,398.89,c:\WildLife\dataset\images\train\v06_f000512.jpg
+v06_f000536,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,536,397.98,c:\WildLife\dataset\images\train\v06_f000536.jpg
+v06_f000568,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,568,337.14,c:\WildLife\dataset\images\train\v06_f000568.jpg
+v06_f000600,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,600,363.09,c:\WildLife\dataset\images\train\v06_f000600.jpg
+v06_f000616,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,616,380.66,c:\WildLife\dataset\images\train\v06_f000616.jpg
+v06_f000640,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,640,347.91,c:\WildLife\dataset\images\train\v06_f000640.jpg
+v06_f000656,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,656,294.56,c:\WildLife\dataset\images\train\v06_f000656.jpg
+v06_f000672,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,672,298.95,c:\WildLife\dataset\images\train\v06_f000672.jpg
+v06_f000696,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,696,378.91,c:\WildLife\dataset\images\train\v06_f000696.jpg
+v06_f000712,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,712,371.39,c:\WildLife\dataset\images\train\v06_f000712.jpg
+v06_f000728,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,728,315.26,c:\WildLife\dataset\images\train\v06_f000728.jpg
+v06_f000744,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,744,267.59,c:\WildLife\dataset\images\train\v06_f000744.jpg
+v06_f000896,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,896,240.81,c:\WildLife\dataset\images\train\v06_f000896.jpg
+v06_f000912,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,912,282.44,c:\WildLife\dataset\images\train\v06_f000912.jpg
+v06_f000936,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,936,361.26,c:\WildLife\dataset\images\train\v06_f000936.jpg
+v06_f001008,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1008,358.12,c:\WildLife\dataset\images\train\v06_f001008.jpg
+v06_f001064,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1064,378.06,c:\WildLife\dataset\images\train\v06_f001064.jpg
+v06_f001080,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1080,364.77,c:\WildLife\dataset\images\train\v06_f001080.jpg
+v06_f001096,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1096,315.72,c:\WildLife\dataset\images\train\v06_f001096.jpg
+v06_f001120,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1120,261.67,c:\WildLife\dataset\images\train\v06_f001120.jpg
+v06_f001136,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1136,224.83,c:\WildLife\dataset\images\train\v06_f001136.jpg
+v06_f001192,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1192,219.65,c:\WildLife\dataset\images\train\v06_f001192.jpg
+v06_f001208,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1208,281.24,c:\WildLife\dataset\images\train\v06_f001208.jpg
+v06_f001264,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1264,340.16,c:\WildLife\dataset\images\train\v06_f001264.jpg
+v06_f001288,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1288,318.44,c:\WildLife\dataset\images\train\v06_f001288.jpg
+v06_f001304,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1304,325.35,c:\WildLife\dataset\images\train\v06_f001304.jpg
+v06_f001328,train,6,AQPL1KsXMRt4OrE8nzcsC87sT7Vg7B5-UtHTp5BgU25_HX0hAoaiic6wGY96NjTEzjLoMXdDU2OUJIYjCB-hpKd6vIS88V-av82liIY.mp4,1328,284.39,c:\WildLife\dataset\images\train\v06_f001328.jpg
+v07_f000000,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,0,3114.91,c:\WildLife\dataset\images\train\v07_f000000.jpg
+v07_f000018,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,18,3117.98,c:\WildLife\dataset\images\train\v07_f000018.jpg
+v07_f000036,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,36,3117.69,c:\WildLife\dataset\images\train\v07_f000036.jpg
+v07_f000054,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,54,3115.09,c:\WildLife\dataset\images\train\v07_f000054.jpg
+v07_f000072,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,72,3120.98,c:\WildLife\dataset\images\train\v07_f000072.jpg
+v07_f000090,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,90,3114.03,c:\WildLife\dataset\images\train\v07_f000090.jpg
+v07_f000126,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,126,3067.64,c:\WildLife\dataset\images\train\v07_f000126.jpg
+v07_f000156,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,156,3075.48,c:\WildLife\dataset\images\train\v07_f000156.jpg
+v07_f000174,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,174,3073.63,c:\WildLife\dataset\images\train\v07_f000174.jpg
+v07_f000192,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,192,3104.68,c:\WildLife\dataset\images\train\v07_f000192.jpg
+v07_f000210,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,210,3119.5,c:\WildLife\dataset\images\train\v07_f000210.jpg
+v07_f000228,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,228,3101.97,c:\WildLife\dataset\images\train\v07_f000228.jpg
+v07_f000246,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,246,3118.24,c:\WildLife\dataset\images\train\v07_f000246.jpg
+v07_f000270,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,270,3109.04,c:\WildLife\dataset\images\train\v07_f000270.jpg
+v07_f000288,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,288,3109.07,c:\WildLife\dataset\images\train\v07_f000288.jpg
+v07_f000306,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,306,3108.86,c:\WildLife\dataset\images\train\v07_f000306.jpg
+v07_f000324,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,324,3116.16,c:\WildLife\dataset\images\train\v07_f000324.jpg
+v07_f000342,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,342,3114.37,c:\WildLife\dataset\images\train\v07_f000342.jpg
+v07_f000360,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,360,3103.55,c:\WildLife\dataset\images\train\v07_f000360.jpg
+v07_f000378,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,378,3090.46,c:\WildLife\dataset\images\train\v07_f000378.jpg
+v07_f000396,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,396,3074.54,c:\WildLife\dataset\images\train\v07_f000396.jpg
+v07_f000486,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,486,3090.38,c:\WildLife\dataset\images\train\v07_f000486.jpg
+v07_f000504,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,504,3079.54,c:\WildLife\dataset\images\train\v07_f000504.jpg
+v07_f000576,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,576,3066.67,c:\WildLife\dataset\images\train\v07_f000576.jpg
+v07_f000594,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,594,3070.59,c:\WildLife\dataset\images\train\v07_f000594.jpg
+v07_f000618,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,618,3081.6,c:\WildLife\dataset\images\train\v07_f000618.jpg
+v07_f000636,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,636,3092.65,c:\WildLife\dataset\images\train\v07_f000636.jpg
+v07_f000654,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,654,3089.16,c:\WildLife\dataset\images\train\v07_f000654.jpg
+v07_f000672,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,672,3098.36,c:\WildLife\dataset\images\train\v07_f000672.jpg
+v07_f000690,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,690,3105.82,c:\WildLife\dataset\images\train\v07_f000690.jpg
+v07_f000708,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,708,3109.31,c:\WildLife\dataset\images\train\v07_f000708.jpg
+v07_f000726,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,726,3108.52,c:\WildLife\dataset\images\train\v07_f000726.jpg
+v07_f000744,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,744,3131.1,c:\WildLife\dataset\images\train\v07_f000744.jpg
+v07_f000762,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,762,3132.9,c:\WildLife\dataset\images\train\v07_f000762.jpg
+v07_f000780,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,780,3124.56,c:\WildLife\dataset\images\train\v07_f000780.jpg
+v07_f000798,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,798,3132.52,c:\WildLife\dataset\images\train\v07_f000798.jpg
+v07_f000816,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,816,3114.82,c:\WildLife\dataset\images\train\v07_f000816.jpg
+v07_f000840,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,840,3117.15,c:\WildLife\dataset\images\train\v07_f000840.jpg
+v07_f000858,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,858,3125.85,c:\WildLife\dataset\images\train\v07_f000858.jpg
+v07_f000876,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,876,3122.22,c:\WildLife\dataset\images\train\v07_f000876.jpg
+v07_f000894,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,894,3113.56,c:\WildLife\dataset\images\train\v07_f000894.jpg
+v07_f000912,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,912,3120.61,c:\WildLife\dataset\images\train\v07_f000912.jpg
+v07_f000930,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,930,3105.85,c:\WildLife\dataset\images\train\v07_f000930.jpg
+v07_f000948,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,948,3110.95,c:\WildLife\dataset\images\train\v07_f000948.jpg
+v07_f000966,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,966,3098.77,c:\WildLife\dataset\images\train\v07_f000966.jpg
+v07_f000984,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,984,3075.07,c:\WildLife\dataset\images\train\v07_f000984.jpg
+v07_f001002,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,1002,3093.12,c:\WildLife\dataset\images\train\v07_f001002.jpg
+v07_f001020,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,1020,3084.94,c:\WildLife\dataset\images\train\v07_f001020.jpg
+v07_f001038,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,1038,3100.07,c:\WildLife\dataset\images\train\v07_f001038.jpg
+v07_f001062,train,7,CP1C1_CP1C1-137-T15_20250320191312_20250320191354.avi,1062,3096.32,c:\WildLife\dataset\images\train\v07_f001062.jpg
+v08_f000056,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,56,1656.01,c:\WildLife\dataset\images\train\v08_f000056.jpg
+v08_f000064,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,64,1646.43,c:\WildLife\dataset\images\train\v08_f000064.jpg
+v08_f000080,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,80,1949.19,c:\WildLife\dataset\images\train\v08_f000080.jpg
+v08_f000096,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,96,1883.49,c:\WildLife\dataset\images\train\v08_f000096.jpg
+v08_f000112,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,112,1729.66,c:\WildLife\dataset\images\train\v08_f000112.jpg
+v08_f000160,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,160,1360.43,c:\WildLife\dataset\images\train\v08_f000160.jpg
+v08_f000192,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,192,1382.32,c:\WildLife\dataset\images\train\v08_f000192.jpg
+v08_f000216,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,216,1641.89,c:\WildLife\dataset\images\train\v08_f000216.jpg
+v08_f000232,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,232,1955.35,c:\WildLife\dataset\images\train\v08_f000232.jpg
+v08_f000248,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,248,2169.37,c:\WildLife\dataset\images\train\v08_f000248.jpg
+v08_f000256,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,256,2238.58,c:\WildLife\dataset\images\train\v08_f000256.jpg
+v08_f000272,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,272,2550.75,c:\WildLife\dataset\images\train\v08_f000272.jpg
+v08_f000288,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,288,2791.98,c:\WildLife\dataset\images\train\v08_f000288.jpg
+v08_f000304,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,304,3029.04,c:\WildLife\dataset\images\train\v08_f000304.jpg
+v08_f000312,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,312,3052.31,c:\WildLife\dataset\images\train\v08_f000312.jpg
+v08_f000336,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,336,1865.24,c:\WildLife\dataset\images\train\v08_f000336.jpg
+v08_f000376,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,376,3549.62,c:\WildLife\dataset\images\train\v08_f000376.jpg
+v08_f000424,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,424,1941.13,c:\WildLife\dataset\images\train\v08_f000424.jpg
+v08_f000440,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,440,1956.84,c:\WildLife\dataset\images\train\v08_f000440.jpg
+v08_f000448,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,448,2073.79,c:\WildLife\dataset\images\train\v08_f000448.jpg
+v08_f000472,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,472,1829.13,c:\WildLife\dataset\images\train\v08_f000472.jpg
+v08_f000488,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,488,1911.56,c:\WildLife\dataset\images\train\v08_f000488.jpg
+v08_f000504,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,504,1704.22,c:\WildLife\dataset\images\train\v08_f000504.jpg
+v08_f000512,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,512,1672.75,c:\WildLife\dataset\images\train\v08_f000512.jpg
+v08_f000528,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,528,1506.71,c:\WildLife\dataset\images\train\v08_f000528.jpg
+v08_f000552,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,552,1795.96,c:\WildLife\dataset\images\train\v08_f000552.jpg
+v08_f000568,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,568,1813.76,c:\WildLife\dataset\images\train\v08_f000568.jpg
+v08_f000600,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,600,1840.69,c:\WildLife\dataset\images\train\v08_f000600.jpg
+v08_f000616,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,616,1742.68,c:\WildLife\dataset\images\train\v08_f000616.jpg
+v08_f000648,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,648,1641.18,c:\WildLife\dataset\images\train\v08_f000648.jpg
+v08_f000680,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,680,1705.97,c:\WildLife\dataset\images\train\v08_f000680.jpg
+v08_f000696,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,696,1665.99,c:\WildLife\dataset\images\train\v08_f000696.jpg
+v08_f000712,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,712,1681.09,c:\WildLife\dataset\images\train\v08_f000712.jpg
+v08_f000720,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,720,1966.75,c:\WildLife\dataset\images\train\v08_f000720.jpg
+v08_f000736,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,736,1468.79,c:\WildLife\dataset\images\train\v08_f000736.jpg
+v08_f000752,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,752,1599.78,c:\WildLife\dataset\images\train\v08_f000752.jpg
+v08_f000768,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,768,1581.85,c:\WildLife\dataset\images\train\v08_f000768.jpg
+v08_f000776,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,776,1630.99,c:\WildLife\dataset\images\train\v08_f000776.jpg
+v08_f000792,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,792,1832.99,c:\WildLife\dataset\images\train\v08_f000792.jpg
+v08_f000824,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,824,1742.2,c:\WildLife\dataset\images\train\v08_f000824.jpg
+v08_f000840,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,840,1488.33,c:\WildLife\dataset\images\train\v08_f000840.jpg
+v08_f000856,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,856,1371.22,c:\WildLife\dataset\images\train\v08_f000856.jpg
+v08_f000864,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,864,1421.32,c:\WildLife\dataset\images\train\v08_f000864.jpg
+v08_f000888,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,888,1547.38,c:\WildLife\dataset\images\train\v08_f000888.jpg
+v08_f000904,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,904,1398.56,c:\WildLife\dataset\images\train\v08_f000904.jpg
+v08_f000920,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,920,1289.35,c:\WildLife\dataset\images\train\v08_f000920.jpg
+v08_f000928,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,928,1239.58,c:\WildLife\dataset\images\train\v08_f000928.jpg
+v08_f000944,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,944,1193.31,c:\WildLife\dataset\images\train\v08_f000944.jpg
+v08_f000960,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,960,1134.51,c:\WildLife\dataset\images\train\v08_f000960.jpg
+v08_f000976,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,976,1170.06,c:\WildLife\dataset\images\train\v08_f000976.jpg
+v08_f001112,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1112,1113.69,c:\WildLife\dataset\images\train\v08_f001112.jpg
+v08_f001152,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1152,1201.54,c:\WildLife\dataset\images\train\v08_f001152.jpg
+v08_f001208,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1208,1228.41,c:\WildLife\dataset\images\train\v08_f001208.jpg
+v08_f001224,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1224,1238.23,c:\WildLife\dataset\images\train\v08_f001224.jpg
+v08_f001248,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1248,1118.48,c:\WildLife\dataset\images\train\v08_f001248.jpg
+v08_f001264,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1264,1124.57,c:\WildLife\dataset\images\train\v08_f001264.jpg
+v08_f001320,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1320,1365.69,c:\WildLife\dataset\images\train\v08_f001320.jpg
+v08_f001352,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1352,1356.33,c:\WildLife\dataset\images\train\v08_f001352.jpg
+v08_f001384,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1384,1312.3,c:\WildLife\dataset\images\train\v08_f001384.jpg
+v08_f001416,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1416,1228.83,c:\WildLife\dataset\images\train\v08_f001416.jpg
+v08_f001424,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1424,1179.2,c:\WildLife\dataset\images\train\v08_f001424.jpg
+v08_f001440,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1440,1205.63,c:\WildLife\dataset\images\train\v08_f001440.jpg
+v08_f001456,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1456,1185.17,c:\WildLife\dataset\images\train\v08_f001456.jpg
+v08_f001472,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1472,1136.27,c:\WildLife\dataset\images\train\v08_f001472.jpg
+v08_f001528,train,8,Rottweiler Is A Loaded Gun . Not Afraid Of Any Threat ........AI video #thor🐕 #new #rottweiler .mp4,1528,1111.8,c:\WildLife\dataset\images\train\v08_f001528.jpg
+v09_f000000,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,0,9058.25,c:\WildLife\dataset\images\train\v09_f000000.jpg
+v09_f000008,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,8,9158.67,c:\WildLife\dataset\images\train\v09_f000008.jpg
+v09_f000016,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,16,9160.95,c:\WildLife\dataset\images\train\v09_f000016.jpg
+v09_f000028,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,28,9164.28,c:\WildLife\dataset\images\train\v09_f000028.jpg
+v09_f000036,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,36,9165.96,c:\WildLife\dataset\images\train\v09_f000036.jpg
+v09_f000048,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,48,9171.03,c:\WildLife\dataset\images\train\v09_f000048.jpg
+v09_f000056,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,56,9147.02,c:\WildLife\dataset\images\train\v09_f000056.jpg
+v09_f000068,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,68,9169.39,c:\WildLife\dataset\images\train\v09_f000068.jpg
+v09_f000076,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,76,9170.71,c:\WildLife\dataset\images\train\v09_f000076.jpg
+v09_f000088,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,88,9165.96,c:\WildLife\dataset\images\train\v09_f000088.jpg
+v09_f000096,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,96,9166.66,c:\WildLife\dataset\images\train\v09_f000096.jpg
+v09_f000108,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,108,9147.85,c:\WildLife\dataset\images\train\v09_f000108.jpg
+v09_f000116,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,116,9145.2,c:\WildLife\dataset\images\train\v09_f000116.jpg
+v09_f000128,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,128,9150.26,c:\WildLife\dataset\images\train\v09_f000128.jpg
+v09_f000136,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,136,9151.36,c:\WildLife\dataset\images\train\v09_f000136.jpg
+v09_f000144,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,144,9154.84,c:\WildLife\dataset\images\train\v09_f000144.jpg
+v09_f000204,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,204,9019.51,c:\WildLife\dataset\images\train\v09_f000204.jpg
+v09_f000212,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,212,8966.41,c:\WildLife\dataset\images\train\v09_f000212.jpg
+v09_f000224,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,224,8965.59,c:\WildLife\dataset\images\train\v09_f000224.jpg
+v09_f000232,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,232,8949.87,c:\WildLife\dataset\images\train\v09_f000232.jpg
+v09_f000260,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,260,8929.82,c:\WildLife\dataset\images\train\v09_f000260.jpg
+v09_f000268,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,268,8942.39,c:\WildLife\dataset\images\train\v09_f000268.jpg
+v09_f000280,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,280,8987.26,c:\WildLife\dataset\images\train\v09_f000280.jpg
+v09_f000288,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,288,8997.4,c:\WildLife\dataset\images\train\v09_f000288.jpg
+v09_f000300,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,300,8941.51,c:\WildLife\dataset\images\train\v09_f000300.jpg
+v09_f000308,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,308,9007.32,c:\WildLife\dataset\images\train\v09_f000308.jpg
+v09_f000320,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,320,9003.09,c:\WildLife\dataset\images\train\v09_f000320.jpg
+v09_f000328,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,328,8993.38,c:\WildLife\dataset\images\train\v09_f000328.jpg
+v09_f000336,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,336,8997.94,c:\WildLife\dataset\images\train\v09_f000336.jpg
+v09_f000348,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,348,9011.08,c:\WildLife\dataset\images\train\v09_f000348.jpg
+v09_f000356,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,356,9033.13,c:\WildLife\dataset\images\train\v09_f000356.jpg
+v09_f000368,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,368,9042.67,c:\WildLife\dataset\images\train\v09_f000368.jpg
+v09_f000376,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,376,9100.04,c:\WildLife\dataset\images\train\v09_f000376.jpg
+v09_f000388,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,388,9165.99,c:\WildLife\dataset\images\train\v09_f000388.jpg
+v09_f000396,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,396,9173.09,c:\WildLife\dataset\images\train\v09_f000396.jpg
+v09_f000408,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,408,9110.56,c:\WildLife\dataset\images\train\v09_f000408.jpg
+v09_f000416,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,416,9106.53,c:\WildLife\dataset\images\train\v09_f000416.jpg
+v09_f000428,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,428,9121.3,c:\WildLife\dataset\images\train\v09_f000428.jpg
+v09_f000436,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,436,9136.22,c:\WildLife\dataset\images\train\v09_f000436.jpg
+v09_f000448,train,9,RP6C6_RP6C6-116-T5_20260313081838_20260313081903 (1).avi,448,9134.96,c:\WildLife\dataset\images\train\v09_f000448.jpg
+v10_f000000,test,10,VID_20260628_171536465.mp4,0,8118.42,c:\WildLife\dataset\images\test\v10_f000000.jpg
+v10_f000014,test,10,VID_20260628_171536465.mp4,14,8636.8,c:\WildLife\dataset\images\test\v10_f000014.jpg
+v10_f000042,test,10,VID_20260628_171536465.mp4,42,8354.75,c:\WildLife\dataset\images\test\v10_f000042.jpg
+v10_f000056,test,10,VID_20260628_171536465.mp4,56,8874.8,c:\WildLife\dataset\images\test\v10_f000056.jpg
+v10_f000084,test,10,VID_20260628_171536465.mp4,84,9248.02,c:\WildLife\dataset\images\test\v10_f000084.jpg
+v10_f000112,test,10,VID_20260628_171536465.mp4,112,8668.24,c:\WildLife\dataset\images\test\v10_f000112.jpg
+v10_f000126,test,10,VID_20260628_171536465.mp4,126,9190.08,c:\WildLife\dataset\images\test\v10_f000126.jpg
+v10_f000154,test,10,VID_20260628_171536465.mp4,154,9668.46,c:\WildLife\dataset\images\test\v10_f000154.jpg
+v10_f000182,test,10,VID_20260628_171536465.mp4,182,9093.92,c:\WildLife\dataset\images\test\v10_f000182.jpg
+v10_f000196,test,10,VID_20260628_171536465.mp4,196,9856.83,c:\WildLife\dataset\images\test\v10_f000196.jpg
+v10_f000224,test,10,VID_20260628_171536465.mp4,224,9839.96,c:\WildLife\dataset\images\test\v10_f000224.jpg
+v10_f000238,test,10,VID_20260628_171536465.mp4,238,9927.49,c:\WildLife\dataset\images\test\v10_f000238.jpg
+v10_f000266,test,10,VID_20260628_171536465.mp4,266,9718.9,c:\WildLife\dataset\images\test\v10_f000266.jpg
+v10_f000294,test,10,VID_20260628_171536465.mp4,294,10154.21,c:\WildLife\dataset\images\test\v10_f000294.jpg
+v10_f000308,test,10,VID_20260628_171536465.mp4,308,9340.51,c:\WildLife\dataset\images\test\v10_f000308.jpg
+v10_f000336,test,10,VID_20260628_171536465.mp4,336,9080.1,c:\WildLife\dataset\images\test\v10_f000336.jpg
+v10_f000378,test,10,VID_20260628_171536465.mp4,378,8378.12,c:\WildLife\dataset\images\test\v10_f000378.jpg
+v10_f000406,test,10,VID_20260628_171536465.mp4,406,8082.44,c:\WildLife\dataset\images\test\v10_f000406.jpg
+v10_f000434,test,10,VID_20260628_171536465.mp4,434,7568.39,c:\WildLife\dataset\images\test\v10_f000434.jpg
+v10_f000504,test,10,VID_20260628_171536465.mp4,504,7757.24,c:\WildLife\dataset\images\test\v10_f000504.jpg
+v11_f000000,train,11,Video-39954.mp4,0,4657.67,c:\WildLife\dataset\images\train\v11_f000000.jpg
+v11_f000008,train,11,Video-39954.mp4,8,4884.98,c:\WildLife\dataset\images\train\v11_f000008.jpg
+v11_f000024,train,11,Video-39954.mp4,24,5185.86,c:\WildLife\dataset\images\train\v11_f000024.jpg
+v11_f000040,train,11,Video-39954.mp4,40,5087.24,c:\WildLife\dataset\images\train\v11_f000040.jpg
+v11_f000064,train,11,Video-39954.mp4,64,4146.17,c:\WildLife\dataset\images\train\v11_f000064.jpg
+v11_f000080,train,11,Video-39954.mp4,80,4619.04,c:\WildLife\dataset\images\train\v11_f000080.jpg
+v11_f000088,train,11,Video-39954.mp4,88,4880.27,c:\WildLife\dataset\images\train\v11_f000088.jpg
+v11_f000104,train,11,Video-39954.mp4,104,5258.4,c:\WildLife\dataset\images\train\v11_f000104.jpg
+v11_f000120,train,11,Video-39954.mp4,120,5080.07,c:\WildLife\dataset\images\train\v11_f000120.jpg
+v11_f000136,train,11,Video-39954.mp4,136,5436.96,c:\WildLife\dataset\images\train\v11_f000136.jpg
+v11_f000152,train,11,Video-39954.mp4,152,5176.47,c:\WildLife\dataset\images\train\v11_f000152.jpg
+v11_f000168,train,11,Video-39954.mp4,168,5178.11,c:\WildLife\dataset\images\train\v11_f000168.jpg
+v11_f000176,train,11,Video-39954.mp4,176,5229.11,c:\WildLife\dataset\images\train\v11_f000176.jpg
+v11_f000192,train,11,Video-39954.mp4,192,5261.28,c:\WildLife\dataset\images\train\v11_f000192.jpg
+v11_f000208,train,11,Video-39954.mp4,208,5198.7,c:\WildLife\dataset\images\train\v11_f000208.jpg
+v11_f000224,train,11,Video-39954.mp4,224,5298.91,c:\WildLife\dataset\images\train\v11_f000224.jpg
+v11_f000248,train,11,Video-39954.mp4,248,5315.37,c:\WildLife\dataset\images\train\v11_f000248.jpg
+v11_f000264,train,11,Video-39954.mp4,264,5436.39,c:\WildLife\dataset\images\train\v11_f000264.jpg
+v11_f000272,train,11,Video-39954.mp4,272,5026.08,c:\WildLife\dataset\images\train\v11_f000272.jpg
+v11_f000288,train,11,Video-39954.mp4,288,4776.9,c:\WildLife\dataset\images\train\v11_f000288.jpg
+v11_f000304,train,11,Video-39954.mp4,304,4661.23,c:\WildLife\dataset\images\train\v11_f000304.jpg
+v11_f000320,train,11,Video-39954.mp4,320,5049.73,c:\WildLife\dataset\images\train\v11_f000320.jpg
+v11_f000336,train,11,Video-39954.mp4,336,5088.68,c:\WildLife\dataset\images\train\v11_f000336.jpg
+v11_f000344,train,11,Video-39954.mp4,344,4995.07,c:\WildLife\dataset\images\train\v11_f000344.jpg
+v11_f000368,train,11,Video-39954.mp4,368,4870.88,c:\WildLife\dataset\images\train\v11_f000368.jpg
+v11_f000384,train,11,Video-39954.mp4,384,4940.5,c:\WildLife\dataset\images\train\v11_f000384.jpg
+v11_f000400,train,11,Video-39954.mp4,400,4732.77,c:\WildLife\dataset\images\train\v11_f000400.jpg
+v11_f000416,train,11,Video-39954.mp4,416,4509.34,c:\WildLife\dataset\images\train\v11_f000416.jpg
+v11_f000432,train,11,Video-39954.mp4,432,4053.86,c:\WildLife\dataset\images\train\v11_f000432.jpg
+v11_f000440,train,11,Video-39954.mp4,440,4299.62,c:\WildLife\dataset\images\train\v11_f000440.jpg
+v11_f000456,train,11,Video-39954.mp4,456,4039.54,c:\WildLife\dataset\images\train\v11_f000456.jpg
+v11_f000480,train,11,Video-39954.mp4,480,3986.64,c:\WildLife\dataset\images\train\v11_f000480.jpg
+v11_f000504,train,11,Video-39954.mp4,504,3891.07,c:\WildLife\dataset\images\train\v11_f000504.jpg
+v11_f000592,train,11,Video-39954.mp4,592,3988.06,c:\WildLife\dataset\images\train\v11_f000592.jpg
+v11_f000608,train,11,Video-39954.mp4,608,4577.01,c:\WildLife\dataset\images\train\v11_f000608.jpg
+v12_f000008,val,12,Video-61561.mp4,8,650.89,c:\WildLife\dataset\images\val\v12_f000008.jpg
+v12_f000096,val,12,Video-61561.mp4,96,666.9,c:\WildLife\dataset\images\val\v12_f000096.jpg
+v12_f000144,val,12,Video-61561.mp4,144,735.19,c:\WildLife\dataset\images\val\v12_f000144.jpg
+v12_f000232,val,12,Video-61561.mp4,232,924.44,c:\WildLife\dataset\images\val\v12_f000232.jpg
+v12_f000264,val,12,Video-61561.mp4,264,1599.41,c:\WildLife\dataset\images\val\v12_f000264.jpg
+v12_f000296,val,12,Video-61561.mp4,296,1783.27,c:\WildLife\dataset\images\val\v12_f000296.jpg
+v12_f000320,val,12,Video-61561.mp4,320,1638.0,c:\WildLife\dataset\images\val\v12_f000320.jpg
+v12_f000344,val,12,Video-61561.mp4,344,2018.43,c:\WildLife\dataset\images\val\v12_f000344.jpg
+v12_f000368,val,12,Video-61561.mp4,368,1904.48,c:\WildLife\dataset\images\val\v12_f000368.jpg
+v12_f000384,val,12,Video-61561.mp4,384,2554.14,c:\WildLife\dataset\images\val\v12_f000384.jpg
+v12_f000408,val,12,Video-61561.mp4,408,2383.2,c:\WildLife\dataset\images\val\v12_f000408.jpg
+v12_f000440,val,12,Video-61561.mp4,440,3008.58,c:\WildLife\dataset\images\val\v12_f000440.jpg
+v12_f000464,val,12,Video-61561.mp4,464,2613.15,c:\WildLife\dataset\images\val\v12_f000464.jpg
+v12_f000480,val,12,Video-61561.mp4,480,2331.67,c:\WildLife\dataset\images\val\v12_f000480.jpg
+v12_f000504,val,12,Video-61561.mp4,504,2621.46,c:\WildLife\dataset\images\val\v12_f000504.jpg
+v12_f000520,val,12,Video-61561.mp4,520,2318.53,c:\WildLife\dataset\images\val\v12_f000520.jpg
+v12_f000536,val,12,Video-61561.mp4,536,2414.61,c:\WildLife\dataset\images\val\v12_f000536.jpg
+v12_f000552,val,12,Video-61561.mp4,552,2371.34,c:\WildLife\dataset\images\val\v12_f000552.jpg
+v12_f000576,val,12,Video-61561.mp4,576,1825.07,c:\WildLife\dataset\images\val\v12_f000576.jpg
+v12_f000592,val,12,Video-61561.mp4,592,2079.03,c:\WildLife\dataset\images\val\v12_f000592.jpg
+v12_f000616,val,12,Video-61561.mp4,616,2219.39,c:\WildLife\dataset\images\val\v12_f000616.jpg
+v12_f000656,val,12,Video-61561.mp4,656,987.59,c:\WildLife\dataset\images\val\v12_f000656.jpg
+v12_f000672,val,12,Video-61561.mp4,672,1969.56,c:\WildLife\dataset\images\val\v12_f000672.jpg
+v12_f000688,val,12,Video-61561.mp4,688,2022.05,c:\WildLife\dataset\images\val\v12_f000688.jpg
+v12_f000712,val,12,Video-61561.mp4,712,2066.32,c:\WildLife\dataset\images\val\v12_f000712.jpg
+v13_f000024,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,24,1393.05,c:\WildLife\dataset\images\val\v13_f000024.jpg
+v13_f000048,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,48,1379.71,c:\WildLife\dataset\images\val\v13_f000048.jpg
+v13_f000064,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,64,1387.58,c:\WildLife\dataset\images\val\v13_f000064.jpg
+v13_f000104,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,104,1403.32,c:\WildLife\dataset\images\val\v13_f000104.jpg
+v13_f000112,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,112,1485.8,c:\WildLife\dataset\images\val\v13_f000112.jpg
+v13_f000120,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,120,1511.79,c:\WildLife\dataset\images\val\v13_f000120.jpg
+v13_f000128,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,128,1539.12,c:\WildLife\dataset\images\val\v13_f000128.jpg
+v13_f000136,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,136,1421.43,c:\WildLife\dataset\images\val\v13_f000136.jpg
+v13_f000144,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,144,1375.37,c:\WildLife\dataset\images\val\v13_f000144.jpg
+v13_f000152,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,152,1473.15,c:\WildLife\dataset\images\val\v13_f000152.jpg
+v13_f000184,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,184,1422.64,c:\WildLife\dataset\images\val\v13_f000184.jpg
+v13_f000200,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,200,1514.49,c:\WildLife\dataset\images\val\v13_f000200.jpg
+v13_f000216,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,216,1515.38,c:\WildLife\dataset\images\val\v13_f000216.jpg
+v13_f000224,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,224,1438.62,c:\WildLife\dataset\images\val\v13_f000224.jpg
+v13_f000240,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,240,1529.48,c:\WildLife\dataset\images\val\v13_f000240.jpg
+v13_f000264,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,264,1379.36,c:\WildLife\dataset\images\val\v13_f000264.jpg
+v13_f000304,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,304,1501.44,c:\WildLife\dataset\images\val\v13_f000304.jpg
+v13_f000336,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,336,1431.82,c:\WildLife\dataset\images\val\v13_f000336.jpg
+v13_f000352,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,352,1516.83,c:\WildLife\dataset\images\val\v13_f000352.jpg
+v13_f000368,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,368,1450.11,c:\WildLife\dataset\images\val\v13_f000368.jpg
+v13_f000392,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,392,1395.14,c:\WildLife\dataset\images\val\v13_f000392.jpg
+v13_f000408,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,408,1438.32,c:\WildLife\dataset\images\val\v13_f000408.jpg
+v13_f000424,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,424,1437.58,c:\WildLife\dataset\images\val\v13_f000424.jpg
+v13_f000448,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,448,1444.71,c:\WildLife\dataset\images\val\v13_f000448.jpg
+v13_f000552,val,13,WhatsApp Video 2026-04-03 at 9.40.56 PM (2).mp4,552,1423.9,c:\WildLife\dataset\images\val\v13_f000552.jpg
+v14_f000000,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,0,652.51,c:\WildLife\dataset\images\train\v14_f000000.jpg
+v14_f000008,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,8,781.02,c:\WildLife\dataset\images\train\v14_f000008.jpg
+v14_f000016,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,16,768.72,c:\WildLife\dataset\images\train\v14_f000016.jpg
+v14_f000024,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,24,854.85,c:\WildLife\dataset\images\train\v14_f000024.jpg
+v14_f000056,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,56,769.65,c:\WildLife\dataset\images\train\v14_f000056.jpg
+v14_f000064,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,64,768.46,c:\WildLife\dataset\images\train\v14_f000064.jpg
+v14_f000072,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,72,796.38,c:\WildLife\dataset\images\train\v14_f000072.jpg
+v14_f000112,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,112,975.04,c:\WildLife\dataset\images\train\v14_f000112.jpg
+v14_f000120,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,120,1081.21,c:\WildLife\dataset\images\train\v14_f000120.jpg
+v14_f000128,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,128,1116.48,c:\WildLife\dataset\images\train\v14_f000128.jpg
+v14_f000136,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,136,1155.63,c:\WildLife\dataset\images\train\v14_f000136.jpg
+v14_f000152,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,152,1279.71,c:\WildLife\dataset\images\train\v14_f000152.jpg
+v14_f000160,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,160,1259.97,c:\WildLife\dataset\images\train\v14_f000160.jpg
+v14_f000168,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,168,1058.51,c:\WildLife\dataset\images\train\v14_f000168.jpg
+v14_f000184,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,184,1032.39,c:\WildLife\dataset\images\train\v14_f000184.jpg
+v14_f000192,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,192,947.94,c:\WildLife\dataset\images\train\v14_f000192.jpg
+v14_f000200,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,200,889.85,c:\WildLife\dataset\images\train\v14_f000200.jpg
+v14_f000208,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,208,926.27,c:\WildLife\dataset\images\train\v14_f000208.jpg
+v14_f000224,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,224,823.78,c:\WildLife\dataset\images\train\v14_f000224.jpg
+v14_f000232,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,232,878.93,c:\WildLife\dataset\images\train\v14_f000232.jpg
+v14_f000240,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,240,943.75,c:\WildLife\dataset\images\train\v14_f000240.jpg
+v14_f000256,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,256,1145.16,c:\WildLife\dataset\images\train\v14_f000256.jpg
+v14_f000264,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,264,1105.05,c:\WildLife\dataset\images\train\v14_f000264.jpg
+v14_f000272,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,272,997.63,c:\WildLife\dataset\images\train\v14_f000272.jpg
+v14_f000288,train,14,WhatsApp Video 2026-04-03 at 9.45.58 PM (1).mp4,288,1068.48,c:\WildLife\dataset\images\train\v14_f000288.jpg
+v15_f000000,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,0,1397.78,c:\WildLife\dataset\images\test\v15_f000000.jpg
+v15_f000021,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,21,749.55,c:\WildLife\dataset\images\test\v15_f000021.jpg
+v15_f000049,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,49,702.25,c:\WildLife\dataset\images\test\v15_f000049.jpg
+v15_f000077,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,77,810.49,c:\WildLife\dataset\images\test\v15_f000077.jpg
+v15_f000098,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,98,1083.41,c:\WildLife\dataset\images\test\v15_f000098.jpg
+v15_f000133,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,133,1218.49,c:\WildLife\dataset\images\test\v15_f000133.jpg
+v15_f000161,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,161,1101.7,c:\WildLife\dataset\images\test\v15_f000161.jpg
+v15_f000196,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,196,1192.27,c:\WildLife\dataset\images\test\v15_f000196.jpg
+v15_f000224,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,224,1331.52,c:\WildLife\dataset\images\test\v15_f000224.jpg
+v15_f000252,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,252,1302.47,c:\WildLife\dataset\images\test\v15_f000252.jpg
+v15_f000322,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,322,796.41,c:\WildLife\dataset\images\test\v15_f000322.jpg
+v15_f000343,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,343,1203.19,c:\WildLife\dataset\images\test\v15_f000343.jpg
+v15_f000364,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,364,1025.81,c:\WildLife\dataset\images\test\v15_f000364.jpg
+v15_f000392,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,392,1150.11,c:\WildLife\dataset\images\test\v15_f000392.jpg
+v15_f000413,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,413,1304.76,c:\WildLife\dataset\images\test\v15_f000413.jpg
+v15_f000441,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,441,962.48,c:\WildLife\dataset\images\test\v15_f000441.jpg
+v15_f000462,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,462,1241.07,c:\WildLife\dataset\images\test\v15_f000462.jpg
+v15_f000483,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,483,1501.2,c:\WildLife\dataset\images\test\v15_f000483.jpg
+v15_f000504,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,504,1639.56,c:\WildLife\dataset\images\test\v15_f000504.jpg
+v15_f000532,test,15,WhatsApp Video 2026-04-04 at 11.06.49 PM.mp4,532,1388.98,c:\WildLife\dataset\images\test\v15_f000532.jpg
+v16_f000000,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,0,2286.63,c:\WildLife\dataset\images\test\v16_f000000.jpg
+v16_f000016,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,16,2262.85,c:\WildLife\dataset\images\test\v16_f000016.jpg
+v16_f000032,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,32,2313.74,c:\WildLife\dataset\images\test\v16_f000032.jpg
+v16_f000048,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,48,2356.52,c:\WildLife\dataset\images\test\v16_f000048.jpg
+v16_f000072,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,72,2326.87,c:\WildLife\dataset\images\test\v16_f000072.jpg
+v16_f000088,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,88,2265.25,c:\WildLife\dataset\images\test\v16_f000088.jpg
+v16_f000104,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,104,2200.54,c:\WildLife\dataset\images\test\v16_f000104.jpg
+v16_f000120,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,120,2182.96,c:\WildLife\dataset\images\test\v16_f000120.jpg
+v16_f000144,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,144,1964.65,c:\WildLife\dataset\images\test\v16_f000144.jpg
+v16_f000176,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,176,1485.12,c:\WildLife\dataset\images\test\v16_f000176.jpg
+v16_f000192,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,192,1614.74,c:\WildLife\dataset\images\test\v16_f000192.jpg
+v16_f000208,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,208,1720.66,c:\WildLife\dataset\images\test\v16_f000208.jpg
+v16_f000232,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,232,1722.98,c:\WildLife\dataset\images\test\v16_f000232.jpg
+v16_f000248,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,248,1638.35,c:\WildLife\dataset\images\test\v16_f000248.jpg
+v16_f000304,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,304,1498.16,c:\WildLife\dataset\images\test\v16_f000304.jpg
+v16_f000456,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,456,2323.67,c:\WildLife\dataset\images\test\v16_f000456.jpg
+v16_f000472,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,472,2243.4,c:\WildLife\dataset\images\test\v16_f000472.jpg
+v16_f000488,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,488,2350.29,c:\WildLife\dataset\images\test\v16_f000488.jpg
+v16_f000504,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,504,2250.27,c:\WildLife\dataset\images\test\v16_f000504.jpg
+v16_f000528,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,528,2713.38,c:\WildLife\dataset\images\test\v16_f000528.jpg
+v16_f000544,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,544,2849.7,c:\WildLife\dataset\images\test\v16_f000544.jpg
+v16_f000560,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,560,2853.68,c:\WildLife\dataset\images\test\v16_f000560.jpg
+v16_f000576,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,576,2678.98,c:\WildLife\dataset\images\test\v16_f000576.jpg
+v16_f000600,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,600,2657.09,c:\WildLife\dataset\images\test\v16_f000600.jpg
+v16_f000616,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,616,2677.95,c:\WildLife\dataset\images\test\v16_f000616.jpg
+v16_f000632,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,632,2604.86,c:\WildLife\dataset\images\test\v16_f000632.jpg
+v16_f000656,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,656,2499.09,c:\WildLife\dataset\images\test\v16_f000656.jpg
+v16_f000672,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,672,2343.35,c:\WildLife\dataset\images\test\v16_f000672.jpg
+v16_f000688,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,688,2272.06,c:\WildLife\dataset\images\test\v16_f000688.jpg
+v16_f000704,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,704,2073.37,c:\WildLife\dataset\images\test\v16_f000704.jpg
+v16_f000728,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,728,2279.41,c:\WildLife\dataset\images\test\v16_f000728.jpg
+v16_f000744,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,744,2397.53,c:\WildLife\dataset\images\test\v16_f000744.jpg
+v16_f000760,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,760,2193.15,c:\WildLife\dataset\images\test\v16_f000760.jpg
+v16_f000776,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,776,1916.07,c:\WildLife\dataset\images\test\v16_f000776.jpg
+v16_f000800,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,800,1962.47,c:\WildLife\dataset\images\test\v16_f000800.jpg
+v16_f000816,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,816,2370.32,c:\WildLife\dataset\images\test\v16_f000816.jpg
+v16_f000832,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,832,2203.44,c:\WildLife\dataset\images\test\v16_f000832.jpg
+v16_f000864,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,864,2014.03,c:\WildLife\dataset\images\test\v16_f000864.jpg
+v16_f000880,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,880,2004.02,c:\WildLife\dataset\images\test\v16_f000880.jpg
+v16_f000896,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,896,2047.19,c:\WildLife\dataset\images\test\v16_f000896.jpg
+v16_f000912,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,912,2293.7,c:\WildLife\dataset\images\test\v16_f000912.jpg
+v16_f000936,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,936,2076.77,c:\WildLife\dataset\images\test\v16_f000936.jpg
+v16_f000952,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,952,2162.0,c:\WildLife\dataset\images\test\v16_f000952.jpg
+v16_f000968,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,968,2233.78,c:\WildLife\dataset\images\test\v16_f000968.jpg
+v16_f000984,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,984,2517.41,c:\WildLife\dataset\images\test\v16_f000984.jpg
+v16_f001008,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1008,2228.13,c:\WildLife\dataset\images\test\v16_f001008.jpg
+v16_f001024,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1024,2182.35,c:\WildLife\dataset\images\test\v16_f001024.jpg
+v16_f001040,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1040,1783.5,c:\WildLife\dataset\images\test\v16_f001040.jpg
+v16_f001064,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1064,1677.15,c:\WildLife\dataset\images\test\v16_f001064.jpg
+v16_f001080,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1080,1862.91,c:\WildLife\dataset\images\test\v16_f001080.jpg
+v16_f001096,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1096,1960.9,c:\WildLife\dataset\images\test\v16_f001096.jpg
+v16_f001112,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1112,1919.97,c:\WildLife\dataset\images\test\v16_f001112.jpg
+v16_f001136,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1136,1939.96,c:\WildLife\dataset\images\test\v16_f001136.jpg
+v16_f001152,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1152,2119.88,c:\WildLife\dataset\images\test\v16_f001152.jpg
+v16_f001168,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1168,1976.6,c:\WildLife\dataset\images\test\v16_f001168.jpg
+v16_f001184,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1184,2552.83,c:\WildLife\dataset\images\test\v16_f001184.jpg
+v16_f001208,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1208,2594.89,c:\WildLife\dataset\images\test\v16_f001208.jpg
+v16_f001224,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1224,2713.62,c:\WildLife\dataset\images\test\v16_f001224.jpg
+v16_f001240,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1240,3484.82,c:\WildLife\dataset\images\test\v16_f001240.jpg
+v16_f001264,test,16,WhatsApp Video 2026-04-04 at 11.07.27 PM.mp4,1264,3234.58,c:\WildLife\dataset\images\test\v16_f001264.jpg
+v17_f000000,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,0,1357.54,c:\WildLife\dataset\images\train\v17_f000000.jpg
+v17_f000016,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,16,1591.55,c:\WildLife\dataset\images\train\v17_f000016.jpg
+v17_f000032,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,32,1619.81,c:\WildLife\dataset\images\train\v17_f000032.jpg
+v17_f000040,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,40,1537.64,c:\WildLife\dataset\images\train\v17_f000040.jpg
+v17_f000088,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,88,1205.92,c:\WildLife\dataset\images\train\v17_f000088.jpg
+v17_f000104,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,104,1246.11,c:\WildLife\dataset\images\train\v17_f000104.jpg
+v17_f000112,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,112,1261.63,c:\WildLife\dataset\images\train\v17_f000112.jpg
+v17_f000120,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,120,1287.51,c:\WildLife\dataset\images\train\v17_f000120.jpg
+v17_f000136,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,136,1194.08,c:\WildLife\dataset\images\train\v17_f000136.jpg
+v17_f000144,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,144,1214.68,c:\WildLife\dataset\images\train\v17_f000144.jpg
+v17_f000160,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,160,1203.81,c:\WildLife\dataset\images\train\v17_f000160.jpg
+v17_f000168,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,168,1239.26,c:\WildLife\dataset\images\train\v17_f000168.jpg
+v17_f000176,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,176,1342.07,c:\WildLife\dataset\images\train\v17_f000176.jpg
+v17_f000184,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,184,1294.5,c:\WildLife\dataset\images\train\v17_f000184.jpg
+v17_f000192,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,192,1382.27,c:\WildLife\dataset\images\train\v17_f000192.jpg
+v17_f000208,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,208,1551.52,c:\WildLife\dataset\images\train\v17_f000208.jpg
+v17_f000216,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,216,1561.04,c:\WildLife\dataset\images\train\v17_f000216.jpg
+v17_f000224,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,224,1580.88,c:\WildLife\dataset\images\train\v17_f000224.jpg
+v17_f000232,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,232,1599.25,c:\WildLife\dataset\images\train\v17_f000232.jpg
+v17_f000256,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,256,1556.95,c:\WildLife\dataset\images\train\v17_f000256.jpg
+v17_f000272,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,272,1482.79,c:\WildLife\dataset\images\train\v17_f000272.jpg
+v17_f000280,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,280,1421.24,c:\WildLife\dataset\images\train\v17_f000280.jpg
+v17_f000288,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,288,1363.0,c:\WildLife\dataset\images\train\v17_f000288.jpg
+v17_f000296,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,296,1508.75,c:\WildLife\dataset\images\train\v17_f000296.jpg
+v17_f000312,train,17,WhatsApp Video 2026-04-04 at 11.16.17 PM.mp4,312,1457.79,c:\WildLife\dataset\images\train\v17_f000312.jpg
+v18_f000000,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,0,2249.11,c:\WildLife\dataset\images\val\v18_f000000.jpg
+v18_f000008,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,8,2209.47,c:\WildLife\dataset\images\val\v18_f000008.jpg
+v18_f000024,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,24,2307.2,c:\WildLife\dataset\images\val\v18_f000024.jpg
+v18_f000072,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,72,2252.07,c:\WildLife\dataset\images\val\v18_f000072.jpg
+v18_f000112,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,112,2223.54,c:\WildLife\dataset\images\val\v18_f000112.jpg
+v18_f000128,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,128,2220.44,c:\WildLife\dataset\images\val\v18_f000128.jpg
+v18_f000160,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,160,2287.57,c:\WildLife\dataset\images\val\v18_f000160.jpg
+v18_f000184,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,184,2161.42,c:\WildLife\dataset\images\val\v18_f000184.jpg
+v18_f000200,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,200,2211.28,c:\WildLife\dataset\images\val\v18_f000200.jpg
+v18_f000232,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,232,2169.13,c:\WildLife\dataset\images\val\v18_f000232.jpg
+v18_f000280,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,280,2323.01,c:\WildLife\dataset\images\val\v18_f000280.jpg
+v18_f000296,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,296,2179.83,c:\WildLife\dataset\images\val\v18_f000296.jpg
+v18_f000320,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,320,2172.39,c:\WildLife\dataset\images\val\v18_f000320.jpg
+v18_f000344,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,344,2159.77,c:\WildLife\dataset\images\val\v18_f000344.jpg
+v18_f000360,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,360,2182.78,c:\WildLife\dataset\images\val\v18_f000360.jpg
+v18_f000368,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,368,2174.78,c:\WildLife\dataset\images\val\v18_f000368.jpg
+v18_f000384,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,384,2170.36,c:\WildLife\dataset\images\val\v18_f000384.jpg
+v18_f000408,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,408,2215.52,c:\WildLife\dataset\images\val\v18_f000408.jpg
+v18_f000424,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,424,2218.24,c:\WildLife\dataset\images\val\v18_f000424.jpg
+v18_f000472,val,18,WhatsApp Video 2026-04-04 at 11.39.47 PM.mp4,472,2240.39,c:\WildLife\dataset\images\val\v18_f000472.jpg
+v19_f000000,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,0,329.51,c:\WildLife\dataset\images\test\v19_f000000.jpg
+v19_f000016,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,16,322.42,c:\WildLife\dataset\images\test\v19_f000016.jpg
+v19_f000040,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,40,316.78,c:\WildLife\dataset\images\test\v19_f000040.jpg
+v19_f000064,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,64,319.37,c:\WildLife\dataset\images\test\v19_f000064.jpg
+v19_f000080,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,80,232.55,c:\WildLife\dataset\images\test\v19_f000080.jpg
+v19_f000104,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,104,262.69,c:\WildLife\dataset\images\test\v19_f000104.jpg
+v19_f000136,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,136,116.98,c:\WildLife\dataset\images\test\v19_f000136.jpg
+v19_f000168,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,168,222.79,c:\WildLife\dataset\images\test\v19_f000168.jpg
+v19_f000184,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,184,261.21,c:\WildLife\dataset\images\test\v19_f000184.jpg
+v19_f000208,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,208,238.06,c:\WildLife\dataset\images\test\v19_f000208.jpg
+v19_f000232,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,232,169.91,c:\WildLife\dataset\images\test\v19_f000232.jpg
+v19_f000256,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,256,192.72,c:\WildLife\dataset\images\test\v19_f000256.jpg
+v19_f000272,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,272,153.38,c:\WildLife\dataset\images\test\v19_f000272.jpg
+v19_f000296,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,296,113.35,c:\WildLife\dataset\images\test\v19_f000296.jpg
+v19_f000320,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,320,82.41,c:\WildLife\dataset\images\test\v19_f000320.jpg
+v19_f000344,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,344,53.23,c:\WildLife\dataset\images\test\v19_f000344.jpg
+v19_f000360,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,360,66.28,c:\WildLife\dataset\images\test\v19_f000360.jpg
+v19_f000384,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,384,37.24,c:\WildLife\dataset\images\test\v19_f000384.jpg
+v19_f000448,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,448,23.74,c:\WildLife\dataset\images\test\v19_f000448.jpg
+v19_f000568,test,19,WhatsApp Video 2026-04-04 at 11.41.07 PM.mp4,568,20.5,c:\WildLife\dataset\images\test\v19_f000568.jpg
+v20_f000016,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,16,575.55,c:\WildLife\dataset\images\train\v20_f000016.jpg
+v20_f000048,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,48,618.23,c:\WildLife\dataset\images\train\v20_f000048.jpg
+v20_f000088,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,88,673.88,c:\WildLife\dataset\images\train\v20_f000088.jpg
+v20_f000112,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,112,751.62,c:\WildLife\dataset\images\train\v20_f000112.jpg
+v20_f000128,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,128,672.89,c:\WildLife\dataset\images\train\v20_f000128.jpg
+v20_f000152,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,152,611.48,c:\WildLife\dataset\images\train\v20_f000152.jpg
+v20_f000176,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,176,553.87,c:\WildLife\dataset\images\train\v20_f000176.jpg
+v20_f000200,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,200,667.92,c:\WildLife\dataset\images\train\v20_f000200.jpg
+v20_f000216,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,216,724.87,c:\WildLife\dataset\images\train\v20_f000216.jpg
+v20_f000256,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,256,806.3,c:\WildLife\dataset\images\train\v20_f000256.jpg
+v20_f000280,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,280,773.68,c:\WildLife\dataset\images\train\v20_f000280.jpg
+v20_f000304,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,304,653.84,c:\WildLife\dataset\images\train\v20_f000304.jpg
+v20_f000320,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,320,699.75,c:\WildLife\dataset\images\train\v20_f000320.jpg
+v20_f000368,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,368,713.79,c:\WildLife\dataset\images\train\v20_f000368.jpg
+v20_f000424,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,424,663.42,c:\WildLife\dataset\images\train\v20_f000424.jpg
+v20_f000480,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,480,642.31,c:\WildLife\dataset\images\train\v20_f000480.jpg
+v20_f000496,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,496,738.04,c:\WildLife\dataset\images\train\v20_f000496.jpg
+v20_f000520,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,520,552.8,c:\WildLife\dataset\images\train\v20_f000520.jpg
+v20_f000544,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,544,545.96,c:\WildLife\dataset\images\train\v20_f000544.jpg
+v20_f000568,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,568,540.79,c:\WildLife\dataset\images\train\v20_f000568.jpg
+v20_f000600,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,600,531.66,c:\WildLife\dataset\images\train\v20_f000600.jpg
+v20_f000624,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,624,567.54,c:\WildLife\dataset\images\train\v20_f000624.jpg
+v20_f000648,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,648,658.77,c:\WildLife\dataset\images\train\v20_f000648.jpg
+v20_f000672,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,672,703.94,c:\WildLife\dataset\images\train\v20_f000672.jpg
+v20_f000688,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,688,798.54,c:\WildLife\dataset\images\train\v20_f000688.jpg
+v20_f000720,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,720,829.37,c:\WildLife\dataset\images\train\v20_f000720.jpg
+v20_f000744,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,744,781.7,c:\WildLife\dataset\images\train\v20_f000744.jpg
+v20_f000768,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,768,795.15,c:\WildLife\dataset\images\train\v20_f000768.jpg
+v20_f000784,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,784,671.65,c:\WildLife\dataset\images\train\v20_f000784.jpg
+v20_f000808,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,808,636.54,c:\WildLife\dataset\images\train\v20_f000808.jpg
+v20_f000832,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,832,597.19,c:\WildLife\dataset\images\train\v20_f000832.jpg
+v20_f000848,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,848,610.66,c:\WildLife\dataset\images\train\v20_f000848.jpg
+v20_f000888,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,888,582.19,c:\WildLife\dataset\images\train\v20_f000888.jpg
+v20_f000920,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,920,630.16,c:\WildLife\dataset\images\train\v20_f000920.jpg
+v20_f000944,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,944,670.52,c:\WildLife\dataset\images\train\v20_f000944.jpg
+v20_f000960,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,960,630.62,c:\WildLife\dataset\images\train\v20_f000960.jpg
+v20_f000984,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,984,616.92,c:\WildLife\dataset\images\train\v20_f000984.jpg
+v20_f001008,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1008,690.02,c:\WildLife\dataset\images\train\v20_f001008.jpg
+v20_f001032,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1032,780.91,c:\WildLife\dataset\images\train\v20_f001032.jpg
+v20_f001064,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1064,860.69,c:\WildLife\dataset\images\train\v20_f001064.jpg
+v20_f001088,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1088,762.96,c:\WildLife\dataset\images\train\v20_f001088.jpg
+v20_f001112,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1112,721.26,c:\WildLife\dataset\images\train\v20_f001112.jpg
+v20_f001136,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1136,734.81,c:\WildLife\dataset\images\train\v20_f001136.jpg
+v20_f001152,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1152,713.19,c:\WildLife\dataset\images\train\v20_f001152.jpg
+v20_f001176,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1176,695.7,c:\WildLife\dataset\images\train\v20_f001176.jpg
+v20_f001200,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1200,679.51,c:\WildLife\dataset\images\train\v20_f001200.jpg
+v20_f001224,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1224,611.25,c:\WildLife\dataset\images\train\v20_f001224.jpg
+v20_f001240,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1240,564.7,c:\WildLife\dataset\images\train\v20_f001240.jpg
+v20_f001264,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1264,514.01,c:\WildLife\dataset\images\train\v20_f001264.jpg
+v20_f001496,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1496,548.95,c:\WildLife\dataset\images\train\v20_f001496.jpg
+v20_f001520,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1520,601.12,c:\WildLife\dataset\images\train\v20_f001520.jpg
+v20_f001536,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1536,622.12,c:\WildLife\dataset\images\train\v20_f001536.jpg
+v20_f001560,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1560,625.28,c:\WildLife\dataset\images\train\v20_f001560.jpg
+v20_f001584,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1584,606.69,c:\WildLife\dataset\images\train\v20_f001584.jpg
+v20_f001608,train,20,WhatsApp Video 2026-04-04 at 11.42.26 PM.mp4,1608,576.44,c:\WildLife\dataset\images\train\v20_f001608.jpg
+v21_f000000,train,21,🦁😌.mp4,0,1918.42,c:\WildLife\dataset\images\train\v21_f000000.jpg
+v21_f000008,train,21,🦁😌.mp4,8,1825.23,c:\WildLife\dataset\images\train\v21_f000008.jpg
+v21_f000016,train,21,🦁😌.mp4,16,1301.58,c:\WildLife\dataset\images\train\v21_f000016.jpg
+v21_f000072,train,21,🦁😌.mp4,72,1590.59,c:\WildLife\dataset\images\train\v21_f000072.jpg
+v21_f000080,train,21,🦁😌.mp4,80,1647.03,c:\WildLife\dataset\images\train\v21_f000080.jpg
+v21_f000096,train,21,🦁😌.mp4,96,1696.51,c:\WildLife\dataset\images\train\v21_f000096.jpg
+v21_f000104,train,21,🦁😌.mp4,104,1920.29,c:\WildLife\dataset\images\train\v21_f000104.jpg
+v21_f000120,train,21,🦁😌.mp4,120,2477.86,c:\WildLife\dataset\images\train\v21_f000120.jpg
+v21_f000128,train,21,🦁😌.mp4,128,2965.31,c:\WildLife\dataset\images\train\v21_f000128.jpg
+v21_f000144,train,21,🦁😌.mp4,144,3354.62,c:\WildLife\dataset\images\train\v21_f000144.jpg
+v21_f000152,train,21,🦁😌.mp4,152,3349.07,c:\WildLife\dataset\images\train\v21_f000152.jpg
+v21_f000168,train,21,🦁😌.mp4,168,3686.88,c:\WildLife\dataset\images\train\v21_f000168.jpg
+v21_f000176,train,21,🦁😌.mp4,176,3600.81,c:\WildLife\dataset\images\train\v21_f000176.jpg
+v21_f000184,train,21,🦁😌.mp4,184,3925.8,c:\WildLife\dataset\images\train\v21_f000184.jpg
+v21_f000200,train,21,🦁😌.mp4,200,4516.59,c:\WildLife\dataset\images\train\v21_f000200.jpg
+v21_f000208,train,21,🦁😌.mp4,208,4618.77,c:\WildLife\dataset\images\train\v21_f000208.jpg
+v21_f000232,train,21,🦁😌.mp4,232,5083.5,c:\WildLife\dataset\images\train\v21_f000232.jpg
+v21_f000264,train,21,🦁😌.mp4,264,2910.85,c:\WildLife\dataset\images\train\v21_f000264.jpg
+v21_f000280,train,21,🦁😌.mp4,280,2091.19,c:\WildLife\dataset\images\train\v21_f000280.jpg
+v21_f000288,train,21,🦁😌.mp4,288,1993.92,c:\WildLife\dataset\images\train\v21_f000288.jpg
+v21_f000304,train,21,🦁😌.mp4,304,1657.12,c:\WildLife\dataset\images\train\v21_f000304.jpg
+v21_f000320,train,21,🦁😌.mp4,320,1208.29,c:\WildLife\dataset\images\train\v21_f000320.jpg
+v21_f000336,train,21,🦁😌.mp4,336,906.32,c:\WildLife\dataset\images\train\v21_f000336.jpg
+v21_f000344,train,21,🦁😌.mp4,344,1083.79,c:\WildLife\dataset\images\train\v21_f000344.jpg
+v21_f000360,train,21,🦁😌.mp4,360,1510.81,c:\WildLife\dataset\images\train\v21_f000360.jpg
